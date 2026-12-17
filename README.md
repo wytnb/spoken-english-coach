@@ -14,9 +14,9 @@
   - 第二部分：已熟练掌握
   - 只在迁移整理时更新
 - `training-log.md`：训练日志
-  - 「最近场景」保留最近 5 条
+  - 「最近场景」保留最近 5 条已结算场景
   - 「待迁移结算」累计 5 个场景结算块后自动迁移整理
-  - 每场出题、结算时更新
+  - 仅场景结算时更新
 
 ## 启动方式
 
@@ -37,8 +37,8 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 
 ## 写入要求
 
-- 出题后，Agent 更新 `training-log.md` 的「最近场景」，保留最近 5 条。
-- 结算后，Agent 向 `training-log.md` 的「待迁移结算」追加本场景记录，不修改 `phrasebook.md`；累计满 5 个场景结算块时自动执行迁移整理。
+- 新建场景时不写 GitHub。
+- 场景结算时，Agent 一次更新 `training-log.md`：向「最近场景」追加本场景记录（完整中文回答台词和回答结构，保留最近 5 条），向「待迁移结算」追加本场景结算；不修改 `phrasebook.md`。累计满 5 个场景结算块时自动执行迁移整理。
 - 迁移整理时（自动触发或手动要求），Agent 更新 `phrasebook.md` 并清空 `training-log.md` 的「待迁移结算」。
 - 若当前端无法写 GitHub 或写入失败，Agent 必须给出可直接写入的完整内容/追加块，不得声称已写入。
 
