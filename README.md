@@ -57,6 +57,7 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 - 场景结算时，Agent 一次更新 `training-log.md`：向「最近场景」追加本场景记录（完整中文回答台词和回答结构，保留最近 5 条），向「待迁移结算」追加本场景结算；不修改 `phrasebook.md`。满 5 个场景结算块时只提示，不自动迁移。
 - 迁移整理时（仅在我的指令下），Agent 更新 `phrasebook.md` 并清空 `training-log.md` 的「待迁移结算」。
 - 若当前端无法写 GitHub 或写入失败，Agent 必须给出可直接写入的完整内容/追加块，不得声称已写入。
+- 通过本地 Git 仓库写入时，修改前和提交前各执行一次 `git pull --rebase` 并重新读取待改文件；不使用 `git push --force`；推送被拒绝或出现冲突时停下核对并保留双方记录，不覆盖远端。
 
 ## 注意
 
