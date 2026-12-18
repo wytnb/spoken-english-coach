@@ -24,6 +24,10 @@
 - 中文回答台词：先不要批量重试。部分订单可能已经成功创建了运单，只是我们的系统没有收到响应。重复提交这些订单可能会产生重复运单。请先核实这些订单在物流平台上的实际状态，只重新提交确认尚未创建运单的订单。对于超过重试次数上限仍未成功的订单，请转交人工处理。
 - 回答结构：暂缓批量重试 → 解释运单可能已创建但未收到响应 → 指出重复提交风险 → 核实状态并限定重提范围 → 将超限仍失败的订单转交人工
 
+### 2026-12-18｜场景 5/5
+- 中文回答台词：初步检查发现，部分门店经理被错误地分配了总部角色，因此获得了超出岗位工作需要的权限。作为临时措施，我们已经撤销了他们的批量导出权限，同时保留了他们查看各自门店销售数据的权限。目前，我们正在检查过去三个月的操作日志，以确认是否有人导出过未经授权的数据。后续，我们还需要重新设计权限审批流程，以降低类似的审计风险。
+- 回答结构：说明角色误配及权限超范围的原因 → 交代临时撤销与保留的权限 → 核查过去三个月的导出记录 → 说明审批流程改进计划
+
 ## 待迁移结算
 
 ### 2026-12-18｜场景 1/5 结算
@@ -86,4 +90,19 @@
   - 部分订单的运单可能已经创建成功｜Waybills may already have been successfully created for some orders.
   - 只重新提交确认尚未创建运单的订单｜Only resubmit orders for which we've confirmed that no waybill has been created.
   - 达到重试上限后仍未成功的订单｜orders that remain unsuccessful after the retry limit is reached
+- 已掌握表达再次出错：无
+
+### 2026-12-18｜场景 5/5 结算
+- 计数变化：
+  - 初步检查｜preliminary review｜1 → 2
+  - 超出岗位工作需要的权限｜permissions beyond what their jobs require｜0 → 1
+  - 操作日志｜operation logs｜5 → 6
+  - 审批流程｜approval process｜1 → 2
+  - 审计风险｜audit risks｜1 → 2
+- 未收录错误候选：
+  - 给某人分配角色｜assign a role to someone
+  - 撤销权限｜revoke permissions
+  - 查看销售数据｜view sales data
+  - 未经授权导出数据｜export data without authorization
+  - 降低类似的审计风险｜reduce similar audit risks
 - 已掌握表达再次出错：无
