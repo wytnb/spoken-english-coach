@@ -20,6 +20,10 @@
 - 中文回答台词：目前的问题主要在于到货时间分布不均。我们可以根据卸货口的处理能力设置可预约时间段，而不是直接增加人手。当供应商选择的时间段已经约满时，系统可以自动推荐其他可选时间段。对于临时取消的预约，系统应该及时重新开放空出的时间段。我们可以通过跟踪司机平均等待时间和卸货口利用率来评估改造效果。
 - 回答结构：解释到货分布问题 → 按处理能力设置预约时段 → 约满时推荐替代时段 → 取消后重新开放时段 → 用等待时间和利用率评估效果
 
+### 2026-12-18｜场景 4/5
+- 中文回答台词：先不要批量重试。部分订单可能已经成功创建了运单，只是我们的系统没有收到响应。重复提交这些订单可能会产生重复运单。请先核实这些订单在物流平台上的实际状态，只重新提交确认尚未创建运单的订单。对于超过重试次数上限仍未成功的订单，请转交人工处理。
+- 回答结构：暂缓批量重试 → 解释运单可能已创建但未收到响应 → 指出重复提交风险 → 核实状态并限定重提范围 → 将超限仍失败的订单转交人工
+
 ## 待迁移结算
 
 ### 2026-12-18｜场景 1/5 结算
@@ -67,4 +71,19 @@
   - 卸货口利用率｜unloading dock utilization｜1 → 0
 - 未收录错误候选：
   - 到货时间全天分布不均｜arrival times are unevenly distributed throughout the day
+- 已掌握表达再次出错：无
+
+### 2026-12-18｜场景 4/5 结算
+- 计数变化：
+  - 运单｜waybill｜0 → 1
+  - 重复运单｜duplicate waybills｜0 → 1
+  - 重复请求｜repeated requests｜2 → 3
+  - 重复请求可能产生重复运单｜Repeated requests may create duplicate waybills.｜0 → 1
+  - 物流平台｜logistics platform｜1 → 2
+  - 核实物流平台上的实际状态｜check the actual status on the logistics platform｜2 → 3
+  - 在重新提交订单前，我们应该先查询这些订单在物流平台上的实际状态｜We should check the actual status of these orders on the logistics platform before resubmitting them.｜0 → 1
+- 未收录错误候选：
+  - 部分订单的运单可能已经创建成功｜Waybills may already have been successfully created for some orders.
+  - 只重新提交确认尚未创建运单的订单｜Only resubmit orders for which we've confirmed that no waybill has been created.
+  - 达到重试上限后仍未成功的订单｜orders that remain unsuccessful after the retry limit is reached
 - 已掌握表达再次出错：无
