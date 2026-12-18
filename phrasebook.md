@@ -27,8 +27,6 @@
 |已经被使用|`have already been used`|1|
 |已经减少了工作量|`has actually reduced the workload`|2|
 |建议系统执行某操作|`recommend that the system do something`|0|
-|考虑将功能纳入下一版本|`consider including the feature in the next release`|0|
-|允许某个接口运行|`allow an API to run`|0|
 |需要被重新提交|`need to be resubmitted`|0|
 |无法立即解决|`cannot be resolved right away`|0|
 |已经完成培训|`have already completed training`|1|
@@ -60,7 +58,6 @@
 |与团队就某事达成一致|`align with the team on something`|6|
 |就某事达成一致|`agree on something`|1|
 |跟踪进度|`keep track of progress`|0|
-|跟踪运营指标|`keep track of operational metrics`|0|
 |对某事产生影响|`have an impact on something`|0|
 |评估 A 对 B 的影响|`assess the impact of A on B`|3|
 |将 A 与 B 关联|`link A to B`|0|
@@ -76,7 +73,6 @@
 |将功能纳入下一版本|`include the feature in the next release`|0|
 |将功能上线至若干门店|`roll out the feature to selected stores`|0|
 |将它上线至若干门店|`roll it out to selected stores`|0|
-|与业务团队确认规则|`align with the business team on the rules`|1|
 |比较 A 和 B|`compare A with B`|1|
 |属于既定验收范围|`fall within the original acceptance scope`|3|
 |逐项确认|`confirm, for each requirement, whether ...`|1|
@@ -86,7 +82,6 @@
 |接口并行运行|`run in parallel`|3|
 |在过渡期内|`during the transition period`|2|
 |进入下一审批阶段|`move to the next approval stage`|0|
-|阻止订单进入下一阶段|`prevent orders from moving to the next stage`|0|
 |安排到后续版本|`schedule something for a future release`|0|
 |由授权人员审核|`be reviewed by authorized staff`|1|
 |交由相关人员人工核实|`pass the orders to the relevant staff for manual verification`|1|
@@ -152,9 +147,7 @@
 |本周内提供详细迁移计划|`provide a detailed migration plan by the end of this week`|1|
 |不能保证按期完成全部接口改造|`cannot guarantee that all the API changes will be completed by the deadline`|0|
 |旧接口停用|`shutdown of the old API`|2|
-|将旧接口停用延期两周|`postpone the shutdown of the old API by two weeks`|1|
 |完成开发和测试|`complete development and testing`|2|
-|系统或接口并行运行|`allow the old and new APIs to run in parallel`|0|
 |安排相应技术支持|`arrange the necessary technical support`|0|
 |位于项目关键路径上|`be on the critical path`|0|
 |验证回滚方案|`validate the rollback plan`|1|
@@ -225,7 +218,6 @@
 |重复请求|`repeated requests`|3|
 |接口超时|`an API timeout`|2|
 |运单创建失败|`waybill creation has failed`|0|
-|待重新提交的订单|`orders that need to be resubmitted`|0|
 |核实物流平台上的实际状态|`check the actual status on the logistics platform`|3|
 |有限的重试次数|`a limited number of retries`|0|
 |超过重试次数上限|`the retry limit is exceeded`|0|
@@ -281,7 +273,6 @@
 |经过批准的临时折扣|`approved temporary discounts`|3|
 |供应商提供的临时折扣|`temporary discounts offered by suppliers`|1|
 |没有合理依据的价格差异|`price discrepancies without a valid justification`|1|
-|阻止订单进入下一审批阶段|`prevent orders from moving to the next approval stage`|0|
 |允许授权人员审核后继续处理|`allow authorized staff to review the orders before processing continues`|0|
 |维护完整操作日志|`maintain complete operation logs`|4|
 |准时送达率|`on-time delivery rate`|0|
@@ -292,7 +283,6 @@
 |客户调整过配送时间的订单|`orders where customers have changed the delivery time`|0|
 |评估影响范围|`assess the scope of the impact`|0|
 |哪些地区或承运商受到最大影响|`which regions or carriers have been affected the most`|0|
-|库存周转率下降|`a decline in the inventory turnover rate`|1|
 |发票金额与采购订单中的金额不一致|`invoice amounts do not match the amounts in the purchase orders`|0|
 |初步检查|`preliminary review`|2|
 |停用系统校验|`disable validation checks`|0|
@@ -311,7 +301,6 @@
 |收银系统|`POS system`|0|
 |积分扣减规则|`points deduction rules`|0|
 |部分退货|`partial returns`|0|
-|积分已经被使用|`the points have already been used`|1|
 |积分调整信息|`points adjustment information`|1|
 |积分扣减失败|`a points deduction fails`|0|
 |重新处理|`reprocessing`|0|
@@ -359,21 +348,14 @@
 |识别反复出现的缺陷的根本原因|`identify the root cause of recurring defects`|0|
 |制定具体的纠正措施|`define specific corrective actions`|0|
 |就指标定义和计算规则达成一致|`align on metric definitions and calculation rules`|0|
-|区分必须满足的条件和可以放宽的条件|`distinguish mandatory conditions from conditions that can be relaxed`|0|
-|重新评估供应商的交付风险|`reassess the vendor's delivery risk`|0|
 |明确恢复原有规则的条件|`define the conditions for reverting to the original rules`|0|
 |根据处理能力设置预约时间段|`set appointment slots based on handling capacity`|0|
 |当所选时间段已约满时推荐其他可选时间段|`suggest alternative slots when the selected slot is fully booked`|1|
 |及时调整预约并重新开放空出的时间段|`adjust appointments promptly and reopen vacated slots`|0|
-|将批次信息与库存变动记录关联|`link batch information to inventory movement records`|0|
 |在召回过程中定位受影响的商品|`locate affected products during a recall`|0|
 |生成受影响商品的库存清单|`generate an inventory list of affected products`|2|
-|防止受影响的商品被销售或交付|`prevent affected products from being sold or delivered`|1|
-|将发票移至付款流程的下一阶段|`move invoices to the next stage of the payment process`|0|
-|单独标记存在差异的发票|`flag invoices with discrepancies separately`|1|
 |防止小额金额差异导致付款延迟|`prevent small discrepancies in amounts from causing payment delays`|0|
 |与财务团队就可接受的误差范围达成一致|`agree with the finance team on an acceptable tolerance range`|1|
-|让收银系统自动发送积分调整信息|`have the POS system automatically send points adjustment information`|0|
 |确保两个系统中的数据保持一致|`ensure the data in both systems stays consistent`|0|
 |记录失败原因并支持重新处理|`record the reason for the failure and support reprocessing`|0|
 |防止遗漏扣减或重复扣减|`prevent missed or duplicate deductions`|0|
@@ -387,12 +369,9 @@
 |对每项需求，我们都需要确认它是否属于原定验收范围|`For each requirement, we need to confirm whether it falls within the original acceptance scope.`|0|
 |正式签字确认前，双方必须明确剩余工作的负责人和完成时间|`Before formally signing off, both sides must clarify who is responsible for the remaining work and when it needs to be completed.`|0|
 |目前还不能得出这个结论，因为两版报表采用不同的统计规则|`We can't draw that conclusion yet because the two versions of the report use different calculation rules.`|0|
-|我们需要按照相同的统计规则重新计算数据|`We need to recalculate the data using the same calculation rules.`|0|
 |我们需要确认准时送达率是否真的下降|`We need to determine whether the on-time delivery rate has actually dropped.`|0|
 |我们无法保证在截止日期前完成所有接口改造|`We can't guarantee that we can complete all the API changes by the deadline.`|0|
-|你们能否将旧接口的停用时间推迟两周？|`Could you postpone the shutdown of the old API by two weeks?`|0|
 |是否可以允许新旧接口在过渡期内并行运行？|`Would it be possible to allow the old and new APIs to run in parallel during the transition period?`|0|
-|我们将在本周结束前提供详细的迁移计划|`We will provide a detailed migration plan by the end of this week.`|0|
 |我们需要明确自动选择门店的规则|`We need to clarify the rules for automatically selecting a store.`|0|
 |系统应该优先考虑门店之间的距离，还是可用库存数量？|`Should the system prioritize the distance between stores or the available inventory quantity?`|0|
 |在这些规则确认前，我无法提供具体的开发工作量估算|`Until these rules are confirmed, I can't provide a detailed estimate of the development effort.`|0|
