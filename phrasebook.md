@@ -10,12 +10,12 @@
 |---|---|---:|
 |建议做某事|`suggest doing something`|1|
 |建议我们做某事|`suggest that we do something`|0|
-|考虑做某事|`consider doing something`|0|
+|考虑做某事|`consider doing something`|1|
 |优先解决问题|`prioritize addressing the issue`|0|
 |让系统执行某操作|`have the system do something`|2|
 |让某人执行某操作|`let someone do something`|0|
 |使系统能够执行某操作|`enable the system to do something`|0|
-|要求某人执行某操作|`require someone to do something`|0|
+|要求某人执行某操作|`require someone to do something`|1|
 |安排某人执行某操作|`arrange for someone to do something`|0|
 |防止某事发生|`prevent something from happening`|6|
 |防止商品被销售|`prevent products from being sold`|2|
@@ -39,13 +39,13 @@
 |先审核，再继续处理|`review the orders and then continue processing them`|0|
 |确定每个阶段何时完成|`specify when each stage will be completed`|1|
 |按照相同规则重新计算|`recalculate using the same rules`|0|
-|尚不能得出这个结论|`We can't draw that conclusion yet`|4|
+|尚不能得出这个结论|`We can't draw that conclusion yet`|5|
 |真正重要的是……|`What really matters is ...`|0|
 |如果确实发生了下降|`if it has actually dropped`|1|
 |重试次数（强调数量）|`the number of retries`|1|
 |若干次重试（强调有多次）|`a number of retries`|0|
 |限定重试次数|`set a limit on the number of retries`|1|
-|可能由……造成（被动语态）|`may be caused by ...`|5|
+|可能由……造成（被动语态）|`may be caused by ...`|4|
 |while 后接动名词表示同时进行|`while maintaining complete operation logs`|0|
 |只有满足条件才……|`only if the conditions are met`|4|
 |做完某事之后|`after doing something`|0|
@@ -62,7 +62,7 @@
 |跟踪进度|`keep track of progress`|0|
 |跟踪运营指标|`keep track of operational metrics`|0|
 |对某事产生影响|`have an impact on something`|0|
-|评估 A 对 B 的影响|`assess the impact of A on B`|2|
+|评估 A 对 B 的影响|`assess the impact of A on B`|3|
 |将 A 与 B 关联|`link A to B`|0|
 |在系统中查看状态|`check the status in the system`|0|
 |向系统发送信息|`send information to the system`|1|
@@ -70,17 +70,17 @@
 |将事项交给相关人员处理|`pass the issue to the relevant staff for handling`|4|
 |将事项移至下一阶段|`move something to the next stage`|0|
 |及时调整预约|`adjust appointments promptly`|1|
-|重新开放空出的时间段|`reopen the vacated time slots`|1|
-|评估改造效果|`evaluate the effectiveness of the changes`|1|
+|重新开放空出的时间段|`reopen the vacated time slots`|2|
+|评估改造效果|`evaluate the effectiveness of the changes`|2|
 |记录失败原因|`record the reason for the failure`|0|
 |将功能纳入下一版本|`include the feature in the next release`|0|
 |将功能上线至若干门店|`roll out the feature to selected stores`|0|
 |将它上线至若干门店|`roll it out to selected stores`|0|
 |与业务团队确认规则|`align with the business team on the rules`|1|
 |比较 A 和 B|`compare A with B`|1|
-|属于既定验收范围|`fall within the original acceptance scope`|2|
+|属于既定验收范围|`fall within the original acceptance scope`|3|
 |逐项确认|`confirm, for each requirement, whether ...`|1|
-|集中在特定场景|`be concentrated in specific scenarios`|1|
+|集中在特定场景|`be concentrated in specific scenarios`|0|
 |按统一规则计算|`use the same calculation rules`|0|
 |将……延期两周|`postpone something by two weeks`|1|
 |接口并行运行|`run in parallel`|3|
@@ -107,6 +107,8 @@
 |开始生效|`take effect`|0|
 |作为临时措施|`as a temporary measure`|0|
 |与某人就某事达成一致|`reach an agreement with someone on something`|0|
+|对某项功能的需求|`a requirement for a feature`|0|
+|一次一个|`one at a time`|0|
 
 ### 3. 软件项目管理高频表达
 
@@ -115,7 +117,7 @@
 |关键路径|`critical path`|0|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
-|上线窗口|`go-live window`|5|
+|上线窗口|`go-live window`|6|
 |系统上线|`the system goes live`|1|
 |回滚方案|`rollback plan`|3|
 |风险可控|`the risks are manageable`|1|
@@ -136,13 +138,13 @@
 |验证改动|`validate the changes`|4|
 |在小范围内试点|`pilot the changes in a small group`|0|
 |扩大推广范围|`expand the rollout`|1|
-|下一个版本|`the next release`|0|
+|下一个版本|`the next release`|1|
 |分批推广|`roll out in phases`|0|
 |扩大试点|`further expand the pilot`|0|
 |停止整个试点|`suspend the entire pilot`|0|
 |先完成验收|`complete acceptance first`|0|
 |正式验收签字|`formal sign-off`|1|
-|验收范围|`acceptance scope`|2|
+|验收范围|`acceptance scope`|3|
 |下一个审批阶段|`the next approval stage`|0|
 |遗留需求|`remaining requirements`|0|
 |明确负责人和完成时间|`clarify who is responsible and when the work must be completed`|0|
@@ -161,11 +163,12 @@
 |通过验收测试|`pass acceptance testing`|1|
 |措施已生效|`the measures are in effect`|0|
 |临时修复|`temporary fixes`|0|
-|保留原定上线窗口|`keep the original go-live window`|1|
-|报表导出|`report export`|0|
+|保留原定上线窗口|`keep the original go-live window`|2|
+|报表导出|`report export`|1|
 |将某项内容设为一项验收条件|`make something an acceptance criterion`|0|
 |本次发布只包含……|`This release only includes ...`|0|
 |开展试点|`run a pilot`|0|
+|批量导出报表|`export reports in bulk`|0|
 
 ### 4. 零售与供应链高频表达
 
@@ -173,8 +176,8 @@
 |---|---|---:|
 |商品|`product`|1|
 |库存可用性|`inventory availability`|0|
-|库存周转率|`inventory turnover rate`|0|
-|缺货率|`stockout rate`|1|
+|库存周转率|`inventory turnover rate`|1|
+|缺货率|`stockout rate`|2|
 |订单履约|`order fulfillment`|3|
 |订单量|`order volume`|0|
 |配送时效|`delivery times`|0|
@@ -189,15 +192,15 @@
 |库存调拨|`inventory transfers`|0|
 |出库作业|`outbound operations`|0|
 |库存变动记录|`inventory movement records`|3|
-|卸货口处理能力|`unloading dock handling capacity`|3|
-|可预约时间段|`available appointment slots`|1|
+|卸货口处理能力|`unloading dock handling capacity`|2|
+|可预约时间段|`available appointment slots`|2|
 |剩余容量|`remaining capacity`|4|
-|预约已满|`fully booked`|3|
-|其他可选时间段|`alternative time slots`|0|
+|预约已满|`fully booked`|4|
+|其他可选时间段|`alternative time slots`|1|
 |迟到的货车|`late-arriving trucks`|2|
-|临时取消预约|`last-minute cancellations`|2|
-|卸货口利用率|`unloading dock utilization`|1|
-|司机平均等待时间|`average driver wait time`|2|
+|临时取消预约|`last-minute cancellations`|3|
+|卸货口利用率|`unloading dock utilization`|0|
+|司机平均等待时间|`average driver wait time`|3|
 |批次数据完整率|`batch data completeness rate`|0|
 |负库存|`negative inventory`|3|
 |库存异常|`inventory issues`|0|
@@ -215,15 +218,15 @@
 |门店日常运营|`stores' daily operations`|2|
 |首批上线门店名单|`the list of stores for the first rollout`|0|
 |线上下单门店自提功能|`click-and-collect feature`|0|
-|物流平台|`logistics platform`|1|
+|物流平台|`logistics platform`|2|
 |物流服务商|`logistics service provider`|1|
-|运单|`waybill`|0|
-|重复运单|`duplicate waybills`|0|
-|重复请求|`repeated requests`|2|
+|运单|`waybill`|1|
+|重复运单|`duplicate waybills`|1|
+|重复请求|`repeated requests`|3|
 |接口超时|`an API timeout`|2|
 |运单创建失败|`waybill creation has failed`|0|
 |待重新提交的订单|`orders that need to be resubmitted`|0|
-|核实物流平台上的实际状态|`check the actual status on the logistics platform`|2|
+|核实物流平台上的实际状态|`check the actual status on the logistics platform`|3|
 |有限的重试次数|`a limited number of retries`|0|
 |超过重试次数上限|`the retry limit is exceeded`|0|
 |转交人工处理|`pass the orders on for manual handling`|0|
@@ -239,6 +242,9 @@
 |紧急到货|`urgent deliveries`|1|
 |门店选择规则|`store selection rules`|0|
 |将这批货的送货时间改到下午三点|`reschedule the shipment for 3 p.m.`|0|
+|特定商品类别|`specific product categories`|0|
+|补货数量过高|`excessively high replenishment quantities`|0|
+|到货时间全天分布不均|`arrival times are unevenly distributed throughout the day`|0|
 
 ### 5. 采购、财务与数据分析高频表达
 
@@ -286,9 +292,9 @@
 |客户调整过配送时间的订单|`orders where customers have changed the delivery time`|0|
 |评估影响范围|`assess the scope of the impact`|0|
 |哪些地区或承运商受到最大影响|`which regions or carriers have been affected the most`|0|
-|库存周转率下降|`a decline in the inventory turnover rate`|0|
+|库存周转率下降|`a decline in the inventory turnover rate`|1|
 |发票金额与采购订单中的金额不一致|`invoice amounts do not match the amounts in the purchase orders`|0|
-|初步检查|`preliminary review`|1|
+|初步检查|`preliminary review`|2|
 |停用系统校验|`disable validation checks`|0|
 |付款申请|`payment request`|0|
 |临时折扣的审批凭证|`proof of approval for a temporary discount`|0|
@@ -313,11 +319,11 @@
 |重复扣减|`duplicate deductions`|1|
 |积分同步成功率|`points synchronization success rate`|0|
 |积分余额异常数量|`the number of point balance discrepancies`|0|
-|审批流程|`approval process`|1|
+|审批流程|`approval process`|2|
 |授予权限|`grant permission`|0|
 |限制权限|`restrict permissions`|1|
-|操作日志|`operation logs`|5|
-|审计风险|`audit risks`|1|
+|操作日志|`operation logs`|6|
+|审计风险|`audit risks`|2|
 |误操作|`operational errors`|0|
 |促销活动|`promotional campaign`|0|
 |促销折扣|`promotional discount`|2|
@@ -332,7 +338,7 @@
 |向用户解释原因|`explain the reason to users`|1|
 |已经产生的异常订单|`abnormal orders that already exist`|0|
 |采取进一步措施|`take further action`|0|
-|超出岗位工作需要的权限|`permissions beyond what their jobs require`|0|
+|超出岗位工作需要的权限|`permissions beyond what their jobs require`|1|
 |将折扣应用于订单|`apply discounts to orders`|0|
 |批量重试|`retry in bulk`|0|
 |核对两个系统中的数据|`cross-check the data in both systems`|1|
@@ -340,6 +346,11 @@
 |总部角色|`the head office role`|0|
 |执行某项操作的权限|`permission to do something`|0|
 |批量导出权限|`bulk export permissions`|0|
+|给某人分配角色|`assign a role to someone`|0|
+|撤销权限|`revoke permissions`|0|
+|查看销售数据|`view sales data`|0|
+|未经授权导出数据|`export data without authorization`|0|
+|降低审计风险|`reduce audit risks`|0|
 
 ### 7. 建议整体记忆的完整短语
 
@@ -351,8 +362,8 @@
 |区分必须满足的条件和可以放宽的条件|`distinguish mandatory conditions from conditions that can be relaxed`|0|
 |重新评估供应商的交付风险|`reassess the vendor's delivery risk`|0|
 |明确恢复原有规则的条件|`define the conditions for reverting to the original rules`|0|
-|根据处理能力设置预约时间段|`set appointment slots based on handling capacity`|1|
-|当所选时间段已约满时推荐其他可选时间段|`suggest alternative slots when the selected slot is fully booked`|0|
+|根据处理能力设置预约时间段|`set appointment slots based on handling capacity`|0|
+|当所选时间段已约满时推荐其他可选时间段|`suggest alternative slots when the selected slot is fully booked`|1|
 |及时调整预约并重新开放空出的时间段|`adjust appointments promptly and reopen vacated slots`|0|
 |将批次信息与库存变动记录关联|`link batch information to inventory movement records`|0|
 |在召回过程中定位受影响的商品|`locate affected products during a recall`|0|
@@ -386,8 +397,8 @@
 |系统应该优先考虑门店之间的距离，还是可用库存数量？|`Should the system prioritize the distance between stores or the available inventory quantity?`|0|
 |在这些规则确认前，我无法提供具体的开发工作量估算|`Until these rules are confirmed, I can't provide a detailed estimate of the development effort.`|0|
 |接口超时并不一定意味着运单创建失败|`An API timeout doesn't necessarily mean that waybill creation has failed.`|0|
-|重复请求可能产生重复运单|`Repeated requests may create duplicate waybills.`|0|
-|在重新提交订单前，我们应该先查询这些订单在物流平台上的实际状态|`We should check the actual status of these orders on the logistics platform before resubmitting them.`|0|
+|重复请求可能产生重复运单|`Repeated requests may create duplicate waybills.`|1|
+|在重新提交订单前，我们应该先查询这些订单在物流平台上的实际状态|`We should check the actual status of these orders on the logistics platform before resubmitting them.`|1|
 |我们可以设置重试次数上限，并将尚未解决的订单转交人工处理|`We can set a limit on the number of retries and pass unresolved orders on for manual handling.`|0|
 |我们需要联系物流服务商，确认故障原因和预计恢复时间|`We need to contact the logistics service provider to confirm the cause of the issue and the estimated recovery time.`|0|
 |对于不允许叠加折扣的情况，系统应在计算价格时阻止折扣叠加|`For cases where discounts cannot be combined, the system should prevent the combination when calculating the price.`|0|
@@ -398,6 +409,8 @@
 |有些差异可能来自尚未更新的合同价格，或供应商提供的已获批准的临时折扣|`Some discrepancies may be caused by contract prices that haven't been updated yet or by approved temporary discounts offered by suppliers.`|1|
 |系统应阻止存在无合理依据价格差异的采购订单进入下一审批阶段|`The system should prevent purchase orders with unjustified price discrepancies from moving to the next approval stage.`|0|
 |对于符合例外条件的订单，授权人员可以先进行审核，再继续处理|`For orders that meet the exception criteria, authorized staff can review them before processing continues.`|0|
+|部分订单的运单可能已经创建成功|`Waybills may already have been successfully created for some orders.`|0|
+|只重新提交确认尚未创建运单的订单|`Only resubmit orders for which we've confirmed that no waybill has been created.`|0|
 
 ## 第二部分：已熟练掌握
 
