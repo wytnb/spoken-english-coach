@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 
 ## 规则版本
 
-`rules-version.txt` 只包含一行版本号，例如 `2026-12-18.2`。修改 `00-main-prompt.md` 至 `04-consolidation.md` 中任一文件后，必须同步更新这个版本号，否则正在进行的对话无法发现规则变化。
+`rules-version.txt` 只包含一行版本号，格式为 `YYYY-MM-DD.N`。修改 `00-main-prompt.md` 至 `04-consolidation.md` 中任一文件后，必须同步递增这个版本号，否则正在进行的对话无法发现规则变化。
 
 ## 单步执行
 
