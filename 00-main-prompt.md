@@ -9,10 +9,11 @@
 - 回答纠错规则：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/02-correction.md
 - 场景结算规则：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/03-settlement.md
 - 迁移整理规则：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/04-consolidation.md
+- 规则版本：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/rules-version.txt
 - 表达清单：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/phrasebook.md
 - 训练日志：https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/training-log.md
 
-`phrasebook.md` 即表达清单，固定分两部分：第一部分「易错内容（仍需巩固）」，第二部分「已熟练掌握」。
+`rules-version.txt` 是 `00-main-prompt.md` 至 `04-consolidation.md` 五份规则文件的统一版本号，内容只有一行。`phrasebook.md` 即表达清单，固定分两部分：第一部分「易错内容（仍需巩固）」，第二部分「已熟练掌握」。
 
 ## 本轮流程
 
@@ -30,11 +31,15 @@
 - 结算：`03-settlement.md` 全文＋表达清单 `phrasebook.md` 的两部分（第一部分用于计分，第二部分用于识别已掌握表达是否再次出错）＋日志 `training-log.md` 的「待迁移结算」＋本对话记录。
 - 迁移整理：`04-consolidation.md` 全文＋`03-settlement.md` 第 1 节＋最新完整表达清单 `phrasebook.md`＋完整日志 `training-log.md`＋本对话记录。
 
-## 读取缓存
+## 规则版本与读取缓存
 
-- 同一对话内，规则文件（`00-main-prompt.md` 至 `04-consolidation.md`）和表达清单 `phrasebook.md` 首次完整读取后直接复用，不重复读取。
-- 例外一：迁移整理更新表达清单后，须重新读取最新 `phrasebook.md`。
-- 例外二：我明确要求查看最新 `phrasebook.md` 时，立即重新读取最新原文，不得使用缓存版本。
+- 对话开始时，与规则文件一起读取 `rules-version.txt`，并在当前对话中记住版本号；同一对话内，`00-main-prompt.md` 至 `04-consolidation.md` 和表达清单 `phrasebook.md` 首次完整读取后直接复用。
+- 每次场景结算时（可与读取 `training-log.md` 一并进行），读取一次最新 `rules-version.txt` 并与当前版本比较；若当前对话没有记录版本号，按版本不一致处理。随后的新场景沿用本次检查结果，不重复检查：
+  - 版本一致：不重新读取规则文件。
+  - 版本不一致：先重新读取最新 `00-main-prompt.md` 至 `04-consolidation.md`，更新当前对话的版本号，再继续结算并出新场景。
+- 迁移整理前若本次对话尚未做过版本检查，先按上述方式检查。
+- 版本检查读取失败时，不阻断训练：继续使用当前对话已加载的规则，并告诉我本次无法检查规则更新；若版本不一致而重新读取规则失败，则按「读取与缺项」停下。
+- 例外：迁移整理更新表达清单后，须重新读取最新 `phrasebook.md`；我明确要求查看最新 `phrasebook.md` 时，立即重新读取最新原文，不得使用缓存版本；我明确要求刷新或查看规则时，立即重新读取最新 `rules-version.txt` 和 `00-main-prompt.md` 至 `04-consolidation.md` 并更新版本号。
 - `training-log.md` 每次写入前必须重新读取最新原文；迁移整理前必须重新读取最新完整表达清单和日志。
 
 表达清单 `phrasebook.md` 是词条、分类和计数的唯一依据，只在迁移整理时更新。

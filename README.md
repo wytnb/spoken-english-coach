@@ -9,6 +9,7 @@
 - `02-correction.md`：回答纠错规则
 - `03-settlement.md`：场景结算规则
 - `04-consolidation.md`：迁移整理规则（每 5 场自动触发，也可随时手动要求）
+- `rules-version.txt`：规则文件（`00-main-prompt.md` 至 `04-consolidation.md`）的统一版本号
 - `phrasebook.md`：表达清单
   - 第一部分：易错内容（仍需巩固）
   - 第二部分：已熟练掌握
@@ -34,6 +35,10 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 ### 飞书 / ZCode 机器人
 
 给机器人配置同样的启动指令，并确保它能访问公网读取 raw URL、具备更新本仓库文件的权限。
+
+## 规则版本
+
+`rules-version.txt` 只包含一行版本号，例如 `2026-12-18.1`。修改 `00-main-prompt.md` 至 `04-consolidation.md` 中任一文件后，必须同步更新这个版本号，否则正在进行的对话无法发现规则变化。
 
 ## 写入要求
 
