@@ -16,6 +16,10 @@
 - 中文回答台词：我们确实在需求评审期间讨论过报表导出功能，但当时双方只确认了单张报表的导出需求。批量导出是否属于原定验收范围，目前仍有争议。在正式签字确认之前，我们需要核对原始需求文档，并要求供应商提供具体的开发工作量估算。如果这项功能不在项目关键路径上，我们可以考虑将它纳入下一个版本，同时保留原定上线窗口。
 - 回答结构：回顾讨论及已确认的范围 → 指出批量导出的验收争议 → 说明签字前的核查和估算要求 → 根据关键路径提出版本安排
 
+### 2026-12-18｜场景 3/5
+- 中文回答台词：目前的问题主要在于到货时间分布不均。我们可以根据卸货口的处理能力设置可预约时间段，而不是直接增加人手。当供应商选择的时间段已经约满时，系统可以自动推荐其他可选时间段。对于临时取消的预约，系统应该及时重新开放空出的时间段。我们可以通过跟踪司机平均等待时间和卸货口利用率来评估改造效果。
+- 回答结构：解释到货分布问题 → 按处理能力设置预约时段 → 约满时推荐替代时段 → 取消后重新开放时段 → 用等待时间和利用率评估效果
+
 ## 待迁移结算
 
 ### 2026-12-18｜场景 1/5 结算
@@ -46,4 +50,21 @@
 - 未收录错误候选：
   - 一次导出一张报表的需求｜the requirement for exporting one report at a time
   - 批量导出报表｜export reports in bulk
+- 已掌握表达再次出错：无
+
+### 2026-12-18｜场景 3/5 结算
+- 计数变化：
+  - 卸货口处理能力｜unloading dock handling capacity｜3 → 2
+  - 根据处理能力设置预约时间段｜set appointment slots based on handling capacity｜1 → 0
+  - 可预约时间段｜available appointment slots｜1 → 2
+  - 预约已满｜fully booked｜3 → 4
+  - 其他可选时间段｜alternative time slots｜0 → 1
+  - 当所选时间段已约满时推荐其他可选时间段｜suggest alternative slots when the selected slot is fully booked｜0 → 1
+  - 临时取消预约｜last-minute cancellations｜2 → 3
+  - 重新开放空出的时间段｜reopen the vacated time slots｜1 → 2
+  - 评估改造效果｜evaluate the effectiveness of the changes｜1 → 2
+  - 司机平均等待时间｜average driver wait time｜2 → 3
+  - 卸货口利用率｜unloading dock utilization｜1 → 0
+- 未收录错误候选：
+  - 到货时间全天分布不均｜arrival times are unevenly distributed throughout the day
 - 已掌握表达再次出错：无
