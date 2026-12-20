@@ -167,7 +167,6 @@
 
 |中文含义|正确表达|跨场景连续正确次数|
 |---|---|---:|
-|商品|`product`|1|
 |库存可用性|`inventory availability`|0|
 |库存周转率|`inventory turnover rate`|1|
 |缺货率|`stockout rate`|2|
