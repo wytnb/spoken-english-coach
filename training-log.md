@@ -76,9 +76,7 @@
 - 已掌握表达再次出错：无
 
 ### 2026-12-20｜场景 4/5 结算
-- 计数变化：
-  - 库存变动记录｜inventory movement records｜3 → 2
-  - 商品｜product｜1 → 2
+- 计数变化：无
 - 未收录错误候选：
   - 与对应的收货记录关联｜be linked to the corresponding goods receipt records
   - 到达目的门店｜arrive at the destination store
