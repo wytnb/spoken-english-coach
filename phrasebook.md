@@ -17,7 +17,6 @@
 |使系统能够执行某操作|`enable the system to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
 |安排某人执行某操作|`arrange for someone to do something`|0|
-|防止某事发生|`prevent something from happening`|6|
 |防止商品被销售|`prevent products from being sold`|2|
 |而不是直接增加人手|`instead of directly increasing staffing`|0|
 |在系统上线之前|`before the system goes live`|1|
@@ -50,6 +49,9 @@
 |导致某人或某事做某事|`cause someone or something to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
 |为避免做某事|`to avoid doing something`|0|
+|即使……也……|`even if ...`|0|
+|协助某人做某事|`assist someone in doing something`|0|
+|使某人难以做某事|`make it difficult for someone to do something`|0|
 
 ### 2. 介词与固定搭配
 
@@ -95,15 +97,21 @@
 |仅凭某项依据|`based on something alone`|0|
 |某项指标增加|`an increase in a metric`|0|
 |某项指标下降|`a decline in a metric`|0|
-|从 A 中区分出 B|`distinguish B from A`|0|
+|从 A 中区分出 B|`distinguish B from A`|1|
 |请求提供某事物或进行某操作|`a request for something`|0|
-|周四之前（不含周四当天）|`before Thursday`|0|
+|周四之前（不含周四当天）|`before Thursday`|1|
 |暂时、眼下|`for now`|0|
 |开始生效|`take effect`|0|
 |作为临时措施|`as a temporary measure`|0|
 |与某人就某事达成一致|`reach an agreement with someone on something`|0|
 |对某项功能的需求|`a requirement for a feature`|0|
-|一次一个|`one at a time`|0|
+|一次一个|`one at a time`|1|
+|今晚零点|`at midnight tonight`|0|
+|受某项规则约束|`be subject to a rule`|0|
+|周五下午|`on Friday afternoon`|0|
+|提前做好准备|`prepare in advance`|0|
+|将某事纳入考虑|`take something into account`|0|
+|持续监控|`continuously monitor`|0|
 
 ### 3. 软件项目管理高频表达
 
@@ -162,6 +170,12 @@
 |本次发布只包含……|`This release only includes ...`|0|
 |开展试点|`run a pilot`|0|
 |批量导出报表|`export reports in bulk`|0|
+|进行现场测试|`run on-site testing`|0|
+|提供设备清单和安装说明|`provide the equipment list and installation guide`|0|
+|技术团队|`technical team`|0|
+|排查网络连接问题|`troubleshoot network connectivity issues`|0|
+|测试过程中可能出现的问题|`issues that may arise during testing`|0|
+|保持正常运行|`remain operational`|0|
 
 ### 4. 零售与供应链高频表达
 
@@ -224,7 +238,7 @@
 |预计恢复时间|`estimated recovery time`|3|
 |退货订单|`return orders`|0|
 |补货数量|`replenishment quantities`|0|
-|高峰时段|`peak hours`|0|
+|高峰时段|`peak hours`|1|
 |预约排程|`appointment scheduling`|0|
 |库存调拨记录|`inventory transfer records`|0|
 |缺失的数据|`missing data`|0|
@@ -236,6 +250,14 @@
 |特定商品类别|`specific product categories`|0|
 |补货数量过高|`excessively high replenishment quantities`|0|
 |到货时间全天分布不均|`arrival times are unevenly distributed throughout the day`|0|
+|顾客申请退款的次数|`the number of refunds customers request`|0|
+|正常退货|`legitimate returns`|0|
+|恶意退款申请|`fraudulent refund requests`|0|
+|到达目的门店|`arrive at the destination store`|0|
+|在途库存|`in-transit inventory`|0|
+|库存核对|`inventory reconciliation`|0|
+|进行一笔测试交易|`run a test transaction`|0|
+|小票打印|`receipt printing`|0|
 
 ### 5. 采购、财务与数据分析高频表达
 
@@ -264,7 +286,7 @@
 |转换规则|`transformation rules`|0|
 |误判率|`false-positive rate`|0|
 |人工审核量|`manual review volume`|0|
-|阈值|`threshold`|1|
+|阈值|`threshold`|2|
 |实际采用率|`actual adoption rate`|1|
 |自动价格校验|`automatic price validation`|0|
 |校验价格|`validate prices`|0|
@@ -290,6 +312,7 @@
 |重新核对发票金额|`recheck the invoice amount`|0|
 |将订单纳入统计|`include orders in the calculation`|0|
 |按门店汇总|`summarized by store`|0|
+|对应的记录|`corresponding records`|0|
 
 ### 6. 会员积分、权限与异常处理
 
@@ -339,6 +362,7 @@
 |查看销售数据|`view sales data`|0|
 |未经授权导出数据|`export data without authorization`|0|
 |降低审计风险|`reduce audit risks`|0|
+|提高触发人工审核的阈值|`raise the threshold for triggering manual review`|0|
 
 ### 7. 建议整体记忆的完整短语
 
@@ -389,6 +413,7 @@
 |对于符合例外条件的订单，授权人员可以先进行审核，再继续处理|`For orders that meet the exception criteria, authorized staff can review them before processing continues.`|0|
 |部分订单的运单可能已经创建成功|`Waybills may already have been successfully created for some orders.`|0|
 |只重新提交确认尚未创建运单的订单|`Only resubmit orders for which we've confirmed that no waybill has been created.`|0|
+|适用哪套规则取决于……|`Which rule applies depends on ...`|0|
 
 ## 第二部分：已熟练掌握
 
@@ -399,6 +424,7 @@
 |允许某人执行某操作|`allow someone to do something`|
 |不建议做某事|`I don't recommend doing something`|
 |……不一定意味着……|`... doesn't necessarily mean that ...`|
+|防止某事发生|`prevent something from happening`|
 
 ### 2. 介词与固定搭配
 
