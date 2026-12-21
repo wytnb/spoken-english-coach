@@ -64,7 +64,6 @@
   - “2 小时送达”标签｜the “2-hour delivery” badge
   - 有现货｜have the item in stock
   - 向某人承诺某事｜promise someone something
-  - 兑现（时间、承诺）｜meet / keep / deliver on
 - 已掌握表达再次出错：无
 
 ### 2026-12-21｜场景 4/5 结算
@@ -76,13 +75,8 @@
 ### 2026-12-21｜场景 5/5 结算
 - 计数变化：
   - 使某人难以做某事｜make it difficult for someone to do something｜0 → 1
-  - 作为临时措施｜as a temporary measure｜0 → 1
   - 安排某人执行某操作｜arrange for someone to do something｜0 → 1
 - 未收录错误候选：
   - 在供应商平台确认｜confirm on the supplier platform
   - 账号注册｜account registration
-  - 这些供应商的订单｜these suppliers' orders
-  - 这部分供应商｜these suppliers
-  - 未注册供应商名单｜a list of unregistered suppliers
-  - 月底前｜by the end of this month
 - 已掌握表达再次出错：无
