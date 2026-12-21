@@ -16,7 +16,7 @@
 |让某人执行某操作|`let someone do something`|0|
 |使系统能够执行某操作|`enable the system to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
-|安排某人执行某操作|`arrange for someone to do something`|0|
+|安排某人执行某操作|`arrange for someone to do something`|1|
 |防止商品被销售|`prevent products from being sold`|2|
 |而不是直接增加人手|`instead of directly increasing staffing`|0|
 |在系统上线之前|`before the system goes live`|1|
@@ -51,13 +51,13 @@
 |为避免做某事|`to avoid doing something`|0|
 |即使……也……|`even if ...`|0|
 |协助某人做某事|`assist someone in doing something`|0|
-|使某人难以做某事|`make it difficult for someone to do something`|0|
+|使某人难以做某事|`make it difficult for someone to do something`|1|
+|向某人承诺某事|`promise someone something`|0|
 
 ### 2. 介词与固定搭配
 
 |中文含义|正确表达|跨场景连续正确次数|
 |---|---|---:|
-|与团队就某事达成一致|`align with the team on something`|6|
 |就某事达成一致|`agree on something`|1|
 |跟踪进度|`keep track of progress`|0|
 |对某事产生影响|`have an impact on something`|0|
@@ -72,15 +72,15 @@
 |重新开放空出的时间段|`reopen the vacated time slots`|2|
 |评估改造效果|`evaluate the effectiveness of the changes`|2|
 |记录失败原因|`record the reason for the failure`|0|
-|将功能纳入下一版本|`include the feature in the next release`|0|
+|将功能纳入下一版本|`include the feature in the next release`|1|
 |将功能上线至若干门店|`roll out the feature to selected stores`|0|
 |将它上线至若干门店|`roll it out to selected stores`|0|
-|比较 A 和 B|`compare A with B`|1|
+|比较 A 和 B|`compare A with B`|2|
 |属于既定验收范围|`fall within the original acceptance scope`|3|
 |逐项确认|`confirm, for each requirement, whether ...`|1|
 |集中在特定场景|`be concentrated in specific scenarios`|0|
 |按统一规则计算|`use the same calculation rules`|0|
-|将……延期两周|`postpone something by two weeks`|1|
+|将……延期两周|`postpone something by two weeks`|2|
 |接口并行运行|`run in parallel`|3|
 |在过渡期内|`during the transition period`|2|
 |进入下一审批阶段|`move to the next approval stage`|0|
@@ -112,6 +112,10 @@
 |提前做好准备|`prepare in advance`|0|
 |将某事纳入考虑|`take something into account`|0|
 |持续监控|`continuously monitor`|0|
+|对采购报表的改进|`improvements to the procurement report`|0|
+|随时间变化|`change over time`|0|
+|对某事的分析|`an analysis of something`|0|
+|在供应商平台确认|`confirm on the supplier platform`|0|
 
 ### 3. 软件项目管理高频表达
 
@@ -141,7 +145,7 @@
 |验证改动|`validate the changes`|4|
 |在小范围内试点|`pilot the changes in a small group`|0|
 |扩大推广范围|`expand the rollout`|1|
-|下一个版本|`the next release`|1|
+|下一个版本|`the next release`|2|
 |分批推广|`roll out in phases`|0|
 |扩大试点|`further expand the pilot`|0|
 |停止整个试点|`suspend the entire pilot`|0|
@@ -258,6 +262,11 @@
 |库存核对|`inventory reconciliation`|0|
 |进行一笔测试交易|`run a test transaction`|0|
 |小票打印|`receipt printing`|0|
+|拣货时间|`picking time`|0|
+|单件商品订单|`single-item orders`|0|
+|订单结构变化|`changes in order mix`|0|
+|“2 小时送达”标签|`the “2-hour delivery” badge`|0|
+|有现货|`have the item in stock`|0|
 
 ### 5. 采购、财务与数据分析高频表达
 
@@ -313,6 +322,8 @@
 |将订单纳入统计|`include orders in the calculation`|0|
 |按门店汇总|`summarized by store`|0|
 |对应的记录|`corresponding records`|0|
+|按每笔订单的商品件数对订单分组|`group the orders by the number of items per order`|0|
+|各组的平均拣货时间|`the average picking time for each group`|0|
 
 ### 6. 会员积分、权限与异常处理
 
@@ -363,6 +374,7 @@
 |未经授权导出数据|`export data without authorization`|0|
 |降低审计风险|`reduce audit risks`|0|
 |提高触发人工审核的阈值|`raise the threshold for triggering manual review`|0|
+|账号注册|`account registration`|0|
 
 ### 7. 建议整体记忆的完整短语
 
@@ -414,6 +426,7 @@
 |部分订单的运单可能已经创建成功|`Waybills may already have been successfully created for some orders.`|0|
 |只重新提交确认尚未创建运单的订单|`Only resubmit orders for which we've confirmed that no waybill has been created.`|0|
 |适用哪套规则取决于……|`Which rule applies depends on ...`|0|
+|询问对方能否接受某项安排|`Would you be okay with us doing something?`|0|
 
 ## 第二部分：已熟练掌握
 
@@ -428,7 +441,9 @@
 
 ### 2. 介词与固定搭配
 
-*暂无条目。*
+|中文含义|正确表达|
+|---|---|
+|与团队就某事达成一致|`align with the team on something`|
 
 ### 3. 软件项目管理高频表达
 

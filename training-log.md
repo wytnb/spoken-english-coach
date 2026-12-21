@@ -35,48 +35,4 @@
 
 ## 待迁移结算
 
-### 2026-12-21｜场景 1/5 结算
-- 计数变化：
-  - 比较 A 和 B｜compare A with B｜1 → 2
-- 未收录错误候选：
-  - 拣货时间｜picking time
-  - 单件商品订单｜single-item orders
-  - 订单结构变化｜changes in order mix
-  - 按每笔订单的商品件数对订单分组｜group the orders by the number of items per order
-  - 各组的平均拣货时间｜the average picking time for each group
-- 已掌握表达再次出错：无
-
-### 2026-12-21｜场景 2/5 结算
-- 计数变化：
-  - 将功能纳入下一版本｜include the feature in the next release｜0 → 1
-  - 下一个版本｜the next release｜1 → 2
-  - 将……延期两周｜postpone something by two weeks｜1 → 2
-  - 与团队就某事达成一致｜align with the team on something｜6 → 7
-- 未收录错误候选：
-  - 询问对方能否接受某项安排｜Would you be okay with us doing something?
-  - 对采购报表的改进｜improvements to the procurement report
-- 已掌握表达再次出错：无
-
-### 2026-12-21｜场景 3/5 结算
-- 计数变化：无
-- 未收录错误候选：
-  - 随时间变化｜change over time
-  - “2 小时送达”标签｜the “2-hour delivery” badge
-  - 有现货｜have the item in stock
-  - 向某人承诺某事｜promise someone something
-- 已掌握表达再次出错：无
-
-### 2026-12-21｜场景 4/5 结算
-- 计数变化：无
-- 未收录错误候选：
-  - 对某事的分析｜an analysis of something
-- 已掌握表达再次出错：无
-
-### 2026-12-21｜场景 5/5 结算
-- 计数变化：
-  - 使某人难以做某事｜make it difficult for someone to do something｜0 → 1
-  - 安排某人执行某操作｜arrange for someone to do something｜0 → 1
-- 未收录错误候选：
-  - 在供应商平台确认｜confirm on the supplier platform
-  - 账号注册｜account registration
-- 已掌握表达再次出错：无
+暂无记录。
