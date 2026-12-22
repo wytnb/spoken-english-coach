@@ -15,22 +15,22 @@
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
 |安排某人执行某操作|`arrange for someone to do something`|1|
-|防止某人或某物被……|`prevent A from being + 过去分词`|2|
+|防止某人或某物被……|`prevent A from being + 过去分词`|1|
 |代替做某事|`instead of doing something`|0|
 |在……之前（接完整从句）|`before + 从句`|1|
-|在……之后（接完整从句）|`after + 从句`|0|
-|已经被……（现在完成时被动）|`have/has already been + 过去分词`|1|
+|在……之后（接完整从句）|`after + 从句`|1|
+|已经被……（现在完成时被动）|`have/has already been + 过去分词`|0|
 |用 recommend 建议某人做某事（从句原形）|`recommend that A do something`|0|
 |需要被……|`need to be + 过去分词`|0|
-|尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|1|
+|尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
 |对于……的情况|`for cases where ...`|0|
-|做某事之前|`before doing something`|0|
+|做某事之前|`before doing something`|1|
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|1|
 |若干个……|`a number of + 复数名词`|0|
 |可能由……造成（被动语态）|`may be caused by ...`|4|
 |在做某事的同时|`while doing something`|0|
-|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|4|
+|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|5|
 |做完某事之后|`after doing something`|0|
 |导致某人或某物做某事|`cause A to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
@@ -45,6 +45,9 @@
 |需要某人做某事|`need someone to do something`|0|
 |可能已经被……|`may already have been + 过去分词`|0|
 |已经确认……的对象|`... for which we've confirmed that ...`|0|
+|只要……|`as long as ...`|0|
+|必须被……|`must be + 过去分词`|0|
+|将暂时无法做某事|`will temporarily be unable to do something`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -60,7 +63,7 @@
 |持续跟踪……|`keep track of A`|0|
 |对……产生影响|`have an impact on A`|0|
 |评估 A 对 B 的影响|`assess the impact of A on B`|3|
-|将 A 与 B 关联|`link A to B`|0|
+|将 A 与 B 关联|`link A to B`|1|
 |在系统中查看状态|`check the status in the system`|0|
 |将 A 发送给 B|`send A to B`|1|
 |给某人提供某物|`provide someone with A`|0|
@@ -68,12 +71,12 @@
 |将某项内容移至下一阶段|`move A to the next stage`|0|
 |及时调整预约|`adjust appointments promptly`|1|
 |重新开放空出的时间段|`reopen the vacated time slots`|2|
-|评估……的效果|`evaluate the effectiveness of A`|2|
+|评估……的效果|`evaluate the effectiveness of A`|3|
 |记录失败原因|`record the reason for the failure`|0|
 |将 A 纳入 B|`include A in B`|1|
 |向 B 推出 A（名词宾语）|`roll out A to B`|0|
 |向 B 推出它（代词居中）|`roll it out to B`|0|
-|比较 A 和 B|`compare A with B`|2|
+|比较 A 和 B|`compare A with B`|1|
 |属于……范围|`fall within ... scope`|3|
 |逐项确认是否……|`confirm, for each A, whether ...`|1|
 |集中在……|`be concentrated in A`|0|
@@ -96,9 +99,9 @@
 |……的下降|`a decline in A`|0|
 |从 A 中区分出 B|`distinguish B from A`|1|
 |对……的请求|`a request for A`|0|
-|某日之前（不含当天）|`before + 日期`|1|
+|某日之前（不含当天）|`before + 日期`|2|
 |暂时、眼下|`for now`|0|
-|开始生效|`take effect`|0|
+|开始生效|`take effect`|1|
 |作为临时措施|`as a temporary measure`|0|
 |与 A 就 B 达成协议|`reach an agreement with A on B`|0|
 |对……的需求|`a requirement for A`|0|
@@ -141,13 +144,19 @@
 |判断是否……|`determine whether ...`|0|
 |明确……的规则|`clarify the rules for doing something`|0|
 |决定是否……|`decide whether ...`|0|
+|某日及以后（含当天）|`on or after + 日期`|0|
+|某项规定适用于……|`a policy applies to A`|0|
+|某项指标的下降|`a drop in A`|0|
+|……的变化|`changes in A`|0|
+|将 A 标记为 B|`mark A as B`|0|
+|恢复正常作业|`resume normal operations`|0|
 
 ### 3. 软件项目管理
 
 |中文含义|正确英文表达|熟练度|
 |---|---|---:|
 |例外条件|`exception criteria`|0|
-|正式签字确认（动词）|`formally sign off`|0|
+|正式签字确认（动词）|`formally sign off`|1|
 |关键路径|`critical path`|0|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
@@ -166,7 +175,7 @@
 |例外处理规则|`exception handling rules`|1|
 |记录最终决定|`document the final decisions`|4|
 |恢复开发|`resume development`|0|
-|回归测试|`regression testing`|1|
+|回归测试|`regression testing`|0|
 |集成测试|`integration testing`|1|
 |代码审查|`code reviews`|2|
 |小范围试点某项改动|`pilot A in a small group`|0|
@@ -204,6 +213,10 @@
 |保持正常运行|`remain operational`|0|
 |反复出现的缺陷|`recurring defects`|0|
 |制定具体的纠正措施|`define specific corrective actions`|0|
+|网络中断期间|`during a network outage`|0|
+|将 A 下载到本地|`download A locally`|0|
+|网络连接恢复|`the internet connection is restored`|0|
+|自动上传|`automatically upload`|0|
 
 ### 4. 零售与供应链
 
@@ -212,7 +225,7 @@
 |预约|`book an appointment`|0|
 |库存可用性|`inventory availability`|0|
 |库存周转率|`inventory turnover rate`|1|
-|缺货率|`stockout rate`|2|
+|缺货率|`stockout rate`|3|
 |订单履约|`order fulfillment`|3|
 |订单量|`order volume`|0|
 |配送时效|`delivery times`|0|
@@ -290,6 +303,12 @@
 |生成库存清单|`generate an inventory list`|2|
 |创建运单|`create a waybill`|1|
 |重新提交订单|`resubmit an order`|1|
+|退还商品|`return an item`|0|
+|扫描小票上的条形码|`scan the barcode on the receipt`|0|
+|尚未发货|`remain unshipped`|0|
+|部分发货|`partially shipped`|0|
+|分别追踪每个包裹|`track each package separately`|0|
+|市场需求|`market demand`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -343,6 +362,7 @@
 |各组的平均值|`the average for each group`|0|
 |交叉核对数据等内容|`cross-check A`|1|
 |两个系统中的数据|`data in both systems`|0|
+|计算错误|`calculation errors`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -363,7 +383,6 @@
 |审批流程|`approval process`|2|
 |授予权限|`grant permission`|0|
 |限制权限|`restrict permissions`|1|
-|操作日志|`operation logs`|6|
 |审计风险|`audit risks`|2|
 |误操作|`operational errors`|0|
 |促销活动|`promotional campaign`|0|
@@ -392,7 +411,7 @@
 |中文含义|正确英文表达|熟练度|
 |---|---|---:|
 |暂时无法解决|`This can't be resolved right away.`|0|
-|尚不能得出这个结论|`We can't draw that conclusion yet`|5|
+|尚不能得出这个结论|`We can't draw that conclusion yet`|6|
 |真正重要的是……|`What really matters is ...`|0|
 |对于是否……仍有争议|`There is still disagreement over whether ...`|0|
 |明确负责人和截止时间|`clarify who's responsible and when the work is due`|0|
@@ -405,6 +424,7 @@
 |在……之前暂时无法……|`Until ..., I can't ...`|0|
 |适用哪套规则取决于……|`Which rule applies depends on ...`|0|
 |询问对方能否接受某项安排|`Would you be okay with us doing something?`|0|
+|询问对方能否完成某事|`Would you be able to do something?`|0|
 
 ## 第二部分：已熟练掌握
 
@@ -442,7 +462,9 @@
 
 ### 6. 会员、权限与异常处理
 
-*暂无条目。*
+|中文含义|正确英文表达|
+|---|---|
+|操作日志|`operation logs`|
 
 ### 7. 通用职场沟通句型
 
