@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 |[新场景](01-new-scene.md)|先定业务任务，主动复习两个独立知识点，出题后等英文作答|无|
 |[回答和重答](02-correction.md)|逐句检查，通过后提示结算，等我发出口令|无|
 |[结算](03-settlement.md)|按本场实际用法判分，更新最近 5 场和待迁移结算|仅[训练日志](training-log.md)|
-|[迁移整理](04-consolidation.md)|收到明确指令后合并本批记录，更新归属并清空已合并结算|日志及有变化的[表达清单](phrasebook.md)和[版本号](rules-version.txt)|
+|[迁移整理](04-consolidation.md)|收到明确指令后合并本批记录，更新归属并清空已合并结算|日志及有变化的[表达清单](phrasebook.md)和[清单版本](rules-version.txt)|
 
 未结算场景只保存在当前对话。结算满 5 场时提示迁移，不自动执行。迁移后可以新开对话从 1/5 继续。
 
@@ -34,6 +34,15 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 
 ## 维护
 
-规则 00–04 或清单改动时同步递增 `rules-version.txt`（`YYYY-MM-DD.N`），单独结算不升级。版本改变时刷新所需规则与清单，纠错不查表。按总提示词的写入规则核对提交，禁止强推。历史保留在 Git 中。
+[版本文件](rules-version.txt) 用两行分别记录规则和表达清单的版本。每次检查只读一次文件。
+
+|字段|何时递增|缓存处理|
+|---|---|---|
+|`rules`|00–04 中任一文件改动|重读总提示词和当前步骤所需规则，其他规则按需加载|
+|`phrasebook`|表达清单改动，包括分数或归属变化|下次使用前读取完整清单，已核验的同版清单可复用|
+
+两项独立按上海日期 `YYYY-MM-DD.N` 编号，新日从 1 起，同日加 1。改动随对应版本一起提交，保留未变字段。两类都改时各递增一次。只改训练日志或 README 时两项都不变。
+
+纠错不查表。迁移前始终重读完整清单和日志。按总提示词核对提交，禁止强推。历史保留在 Git 中。
 
 仓库公开。不要提交访问令牌、其他个人笔记或完整英文作答档案。
