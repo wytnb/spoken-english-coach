@@ -8,22 +8,22 @@
 |---|---|---:|
 |建议做某事|`suggest doing something`|1|
 |用 suggest 建议某人做某事（从句原形）|`suggest that A do something`|0|
-|考虑做某事|`consider doing something`|1|
+|考虑做某事|`consider doing something`|0|
 |优先做某事|`prioritize doing something`|0|
 |让某人或系统执行操作|`have A do something`|2|
 |让某人做某事|`let someone do something`|0|
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
-|安排某人执行某操作|`arrange for someone to do something`|1|
+|安排某人执行某操作|`arrange for someone to do something`|2|
 |防止某人或某物被……|`prevent A from being + 过去分词`|1|
-|代替做某事|`instead of doing something`|0|
+|代替做某事|`instead of doing something`|1|
 |在……之前（接完整从句）|`before + 从句`|1|
 |在……之后（接完整从句）|`after + 从句`|1|
 |已经被……（现在完成时被动）|`have/has already been + 过去分词`|0|
 |用 recommend 建议某人做某事（从句原形）|`recommend that A do something`|0|
 |需要被……|`need to be + 过去分词`|0|
 |尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
-|对于……的情况|`for cases where ...`|0|
+|对于……的情况|`for cases where ...`|1|
 |做某事之前|`before doing something`|1|
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|1|
@@ -37,7 +37,7 @@
 |为避免做某事|`to avoid doing something`|0|
 |即使……也……|`even if ...`|0|
 |协助某人做某事|`assist someone in doing something`|0|
-|使某人难以做某事|`make it difficult for someone to do something`|1|
+|使某人难以做某事|`make it difficult for someone to do something`|2|
 |向某人承诺某事|`promise someone something`|0|
 |……的订单（关系从句）|`orders where ...`|0|
 |必须受限制的……|`... that must be restricted`|1|
@@ -48,6 +48,7 @@
 |只要……|`as long as ...`|0|
 |必须被……|`must be + 过去分词`|0|
 |将暂时无法做某事|`will temporarily be unable to do something`|0|
+|超过一半的……|`over half of the ...`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -57,8 +58,8 @@
 |减少工作量|`reduce the workload`|2|
 |完成培训|`complete training`|1|
 |明确何时……|`specify when ...`|1|
-|为……设上限|`set a limit on A`|1|
-|满足条件|`meet the conditions / the conditions are met`|0|
+|为……设上限|`set a limit on A`|0|
+|满足条件|`meet the conditions / the conditions are met`|1|
 |就某事达成一致（不带协商对象）|`agree on A`|1|
 |持续跟踪……|`keep track of A`|0|
 |对……产生影响|`have an impact on A`|0|
@@ -124,7 +125,7 @@
 |将……重置为零|`reset A to zero`|1|
 |有限数量的……|`a limited number of + 复数名词`|0|
 |转交人工处理|`pass A on for manual handling`|0|
-|补齐缺失的数据|`fill in missing data`|0|
+|补齐缺失的数据|`fill in missing data`|1|
 |将 A 改期至某时|`reschedule A for + 时间`|0|
 |数量过高|`excessively high quantities`|0|
 |全天分布不均|`be unevenly distributed throughout the day`|0|
@@ -150,6 +151,14 @@
 |……的变化|`changes in A`|0|
 |将 A 标记为 B|`mark A as B`|0|
 |恢复正常作业|`resume normal operations`|0|
+|在两个时间点之间|`between A and B`|0|
+|向某人推荐某物|`recommend something to someone`|0|
+|不会影响……（确定判断）|`won't affect A`|0|
+|使用条件|`conditions for use`|0|
+|默认情况下|`by default`|0|
+|为某人省下最多的钱|`save someone the most money`|0|
+|即将过期|`be about to expire`|0|
+|在星期几有空|`be available on + 星期`|0|
 
 ### 3. 软件项目管理
 
@@ -160,7 +169,6 @@
 |关键路径|`critical path`|0|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
-|上线窗口|`go-live window`|6|
 |系统上线|`go live`|1|
 |回滚方案|`rollback plan`|3|
 |风险可控|`the risks are manageable`|1|
@@ -199,7 +207,7 @@
 |准备好上线|`be ready to go live`|0|
 |通过验收测试|`pass acceptance testing`|1|
 |临时修复|`temporary fixes`|0|
-|保留原定上线窗口|`keep the original go-live window`|2|
+|保留原定上线窗口|`keep the original go-live window`|3|
 |报表导出|`report export`|1|
 |将 A 设为验收条件|`make A an acceptance criterion`|0|
 |开展试点|`run a pilot`|0|
@@ -243,7 +251,7 @@
 |卸货口处理能力|`unloading dock handling capacity`|2|
 |可预约时间段|`available appointment slots`|2|
 |剩余容量|`remaining capacity`|4|
-|预约已满|`fully booked`|4|
+|预约已满|`fully booked`|5|
 |其他可选时间段|`alternative time slots`|1|
 |迟到的货车|`late-arriving trucks`|2|
 |临时取消预约|`last-minute cancellations`|3|
@@ -280,7 +288,7 @@
 |高峰时段|`peak hours`|1|
 |预约排程|`appointment scheduling`|0|
 |库存调拨记录|`inventory transfer records`|0|
-|缺失的数据|`missing data`|0|
+|缺失的数据|`missing data`|1|
 |额外车辆|`additional trucks`|0|
 |紧急到货|`urgent deliveries`|1|
 |门店选择规则|`store selection rules`|0|
@@ -309,6 +317,10 @@
 |部分发货|`partially shipped`|0|
 |分别追踪每个包裹|`track each package separately`|0|
 |市场需求|`market demand`|0|
+|在指定时段内送达|`arrive within the specified time slot`|0|
+|配送员|`delivery drivers`|0|
+|到货（货物）|`incoming goods`|0|
+|订单创建时间|`order creation time`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -316,7 +328,7 @@
 |---|---|---:|
 |合同价格|`contract prices`|0|
 |按相同规则重新计算|`recalculate using the same rules`|0|
-|采购订单|`purchase orders`|2|
+|采购订单|`purchase orders`|3|
 |收货记录|`goods receipts`|0|
 |供应商发票|`supplier invoices`|1|
 |完全匹配|`match exactly`|0|
@@ -363,6 +375,8 @@
 |交叉核对数据等内容|`cross-check A`|1|
 |两个系统中的数据|`data in both systems`|0|
 |计算错误|`calculation errors`|0|
+|交易数据已丢失|`transaction data has been lost`|0|
+|差异仍然存在|`discrepancies still exist`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -405,6 +419,7 @@
 |降低审计风险|`reduce audit risks`|0|
 |提高触发人工审核的阈值|`raise the threshold for manual review`|0|
 |账号注册|`account registration`|0|
+|最大的折扣|`the largest discount`|0|
 
 ### 7. 通用职场沟通句型
 
@@ -449,6 +464,7 @@
 |---|---|
 |未解决事项|`unresolved items`|
 |运营团队|`operations team`|
+|上线窗口|`go-live window`|
 
 ### 4. 零售与供应链
 
