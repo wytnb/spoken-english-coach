@@ -6,19 +6,19 @@
 
 |中文含义|正确英文表达|熟练度|
 |---|---|---:|
-|建议做某事|`suggest doing something`|1|
+|建议做某事|`suggest doing something`|0|
 |用 suggest 建议某人做某事（从句原形）|`suggest that A do something`|0|
 |考虑做某事|`consider doing something`|0|
-|优先做某事|`prioritize doing something`|0|
+|优先做某事|`prioritize doing something`|1|
 |让某人或系统执行操作|`have A do something`|2|
 |让某人做某事|`let someone do something`|0|
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
-|安排某人执行某操作|`arrange for someone to do something`|2|
-|防止某人或某物被……|`prevent A from being + 过去分词`|1|
+|安排某人执行某操作|`arrange for someone to do something`|3|
+|防止某人或某物被……|`prevent A from being + 过去分词`|2|
 |代替做某事|`instead of doing something`|2|
 |在……之前（接完整从句）|`before + 从句`|1|
-|在……之后（接完整从句）|`after + 从句`|1|
+|在……之后（接完整从句）|`after + 从句`|2|
 |已经被……（现在完成时被动）|`have/has already been + 过去分词`|0|
 |用 recommend 建议某人做某事（从句原形）|`recommend that A do something`|0|
 |需要被……|`need to be + 过去分词`|0|
@@ -28,14 +28,14 @@
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|1|
 |若干个……|`a number of + 复数名词`|0|
-|可能由……造成（被动语态）|`may be caused by ...`|4|
-|在做某事的同时|`while doing something`|0|
+|可能由……造成（被动语态）|`may be caused by ...`|5|
+|在做某事的同时|`while doing something`|1|
 |只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|6|
 |做完某事之后|`after doing something`|0|
 |导致某人或某物做某事|`cause A to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
 |为避免做某事|`to avoid doing something`|0|
-|即使……也……|`even if ...`|0|
+|即使……也……|`even if ...`|1|
 |协助某人做某事|`assist someone in doing something`|0|
 |使某人难以做某事|`make it difficult for someone to do something`|2|
 |向某人承诺某事|`promise someone something`|0|
@@ -45,13 +45,17 @@
 |需要某人做某事|`need someone to do something`|0|
 |可能已经被……|`may already have been + 过去分词`|0|
 |已经确认……的对象|`... for which we've confirmed that ...`|0|
-|只要……|`as long as ...`|0|
+|只要……|`as long as ...`|1|
 |必须被……|`must be + 过去分词`|0|
 |将暂时无法做某事|`will temporarily be unable to do something`|0|
 |超过一半的……|`over half of the ...`|0|
 |A 时期的某指标是 B 时期的 n 倍（that 指代指标）|`... in A is n times that in B`|0|
 |直到……才……|`not ... until ...`|0|
 |虽然……但……（主句不用 but）|`Although A, B.`|0|
+|花费时间做某事|`spend time doing something`|0|
+|等待某人做某事|`wait for someone to do something`|0|
+|有助于做某事|`help do something`|0|
+|提醒某人哪些……|`remind someone which ...`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -103,9 +107,9 @@
 |……的下降|`a decline in A`|0|
 |从 A 中区分出 B|`distinguish B from A`|1|
 |对……的请求|`a request for A`|0|
-|某日之前（不含当天）|`before + 日期`|2|
+|某日之前（不含当天）|`before + 日期`|3|
 |暂时、眼下|`for now`|0|
-|开始生效|`take effect`|1|
+|开始生效|`take effect`|0|
 |作为临时措施|`as a temporary measure`|1|
 |与 A 就 B 达成协议|`reach an agreement with A on B`|0|
 |对……的需求|`a requirement for A`|0|
@@ -158,13 +162,16 @@
 |向某人推荐某物|`recommend something to someone`|0|
 |不会影响……（确定判断）|`won't affect A`|0|
 |使用条件|`conditions for use`|0|
-|默认情况下|`by default`|0|
+|默认情况下|`by default`|1|
 |为某人省下最多的钱|`save someone the most money`|0|
-|即将过期|`be about to expire`|0|
+|即将过期|`be about to expire`|1|
 |在星期几有空|`be available on + 星期`|0|
 |另一名员工|`another staff member`|0|
 |说明……的原因|`explain the reason for A`|0|
 |能代表……|`be representative of A`|0|
+|生效日期|`effective date`|0|
+|将 A 融入 B|`incorporate A into B`|0|
+|初步调查|`initial investigation`|0|
 
 ### 3. 软件项目管理
 
@@ -172,7 +179,7 @@
 |---|---|---:|
 |例外条件|`exception criteria`|0|
 |正式签字确认（动词）|`formally sign off`|1|
-|关键路径|`critical path`|0|
+|关键路径|`critical path`|1|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
 |系统上线|`go live`|1|
@@ -190,7 +197,7 @@
 |记录最终决定|`document the final decisions`|4|
 |恢复开发|`resume development`|0|
 |回归测试|`regression testing`|0|
-|集成测试|`integration testing`|1|
+|集成测试|`integration testing`|2|
 |代码审查|`code reviews`|2|
 |小范围试点某项改动|`pilot A in a small group`|0|
 |扩大推广范围|`expand the rollout`|1|
@@ -231,6 +238,10 @@
 |将 A 下载到本地|`download A locally`|0|
 |网络连接恢复|`the internet connection is restored`|0|
 |自动上传|`automatically upload`|0|
+|项目（区别于项目集）|`project`|0|
+|修复问题|`fix issues`|0|
+|超时的请求|`timed-out requests`|0|
+|关闭某项功能|`turn off a feature`|0|
 
 ### 4. 零售与供应链
 
@@ -342,6 +353,10 @@
 |商品失窃率|`merchandise theft rate`|0|
 |社区门店|`neighborhood stores`|0|
 |经营环境|`operating environments`|0|
+|下单|`place an order`|0|
+|申请退货|`request a return`|0|
+|实时通道拥堵情况|`real-time aisle congestion`|0|
+|拣货路线|`picking route`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -403,6 +418,7 @@
 |季节性因素|`seasonal factors`|0|
 |批准额外费用|`approve additional fees`|0|
 |设备维护成本|`equipment maintenance costs`|0|
+|付款处理|`payment processing`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -446,6 +462,8 @@
 |提高触发人工审核的阈值|`raise the threshold for manual review`|0|
 |账号注册|`account registration`|0|
 |最大的折扣|`the largest discount`|0|
+|优惠券核销率|`coupon redemption rate`|0|
+|给某人折扣|`give someone a discount`|0|
 
 ### 7. 通用职场沟通句型
 
