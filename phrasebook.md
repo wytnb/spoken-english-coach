@@ -16,7 +16,7 @@
 |要求某人执行某操作|`require someone to do something`|1|
 |安排某人执行某操作|`arrange for someone to do something`|2|
 |防止某人或某物被……|`prevent A from being + 过去分词`|1|
-|代替做某事|`instead of doing something`|1|
+|代替做某事|`instead of doing something`|2|
 |在……之前（接完整从句）|`before + 从句`|1|
 |在……之后（接完整从句）|`after + 从句`|1|
 |已经被……（现在完成时被动）|`have/has already been + 过去分词`|0|
@@ -24,13 +24,13 @@
 |需要被……|`need to be + 过去分词`|0|
 |尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
 |对于……的情况|`for cases where ...`|1|
-|做某事之前|`before doing something`|1|
+|做某事之前|`before doing something`|0|
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|1|
 |若干个……|`a number of + 复数名词`|0|
 |可能由……造成（被动语态）|`may be caused by ...`|4|
 |在做某事的同时|`while doing something`|0|
-|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|5|
+|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|6|
 |做完某事之后|`after doing something`|0|
 |导致某人或某物做某事|`cause A to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
@@ -49,6 +49,9 @@
 |必须被……|`must be + 过去分词`|0|
 |将暂时无法做某事|`will temporarily be unable to do something`|0|
 |超过一半的……|`over half of the ...`|0|
+|A 时期的某指标是 B 时期的 n 倍（that 指代指标）|`... in A is n times that in B`|0|
+|直到……才……|`not ... until ...`|0|
+|虽然……但……（主句不用 but）|`Although A, B.`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -66,21 +69,21 @@
 |评估 A 对 B 的影响|`assess the impact of A on B`|3|
 |将 A 与 B 关联|`link A to B`|1|
 |在系统中查看状态|`check the status in the system`|0|
-|将 A 发送给 B|`send A to B`|1|
+|将 A 发送给 B|`send A to B`|2|
 |给某人提供某物|`provide someone with A`|0|
 |将 A 交给 B 做某种处理|`pass A to B for + 名词`|4|
 |将某项内容移至下一阶段|`move A to the next stage`|0|
 |及时调整预约|`adjust appointments promptly`|1|
 |重新开放空出的时间段|`reopen the vacated time slots`|2|
-|评估……的效果|`evaluate the effectiveness of A`|3|
+|评估……的效果|`evaluate the effectiveness of A`|4|
 |记录失败原因|`record the reason for the failure`|0|
 |将 A 纳入 B|`include A in B`|1|
 |向 B 推出 A（名词宾语）|`roll out A to B`|0|
 |向 B 推出它（代词居中）|`roll it out to B`|0|
-|比较 A 和 B|`compare A with B`|1|
-|属于……范围|`fall within ... scope`|3|
+|比较 A 和 B|`compare A with B`|2|
+|属于……范围|`fall within ... scope`|4|
 |逐项确认是否……|`confirm, for each A, whether ...`|1|
-|集中在……|`be concentrated in A`|0|
+|集中在……|`be concentrated in A`|1|
 |按统一规则计算|`use the same calculation rules`|0|
 |将 A 推迟一段时间|`postpone A by + 时长`|2|
 |并行运行|`run in parallel`|3|
@@ -93,7 +96,7 @@
 |在指定时间窗口内|`within the scheduled window`|0|
 |满足标准|`meet the criteria / the criteria are met`|0|
 |将 A 限制在 B 范围内|`restrict A to B`|0|
-|对……负责|`be responsible for A`|0|
+|对……负责|`be responsible for A`|1|
 |在小范围内|`on a small scale`|0|
 |仅凭……|`based on A alone`|0|
 |……的增加|`an increase in A`|0|
@@ -103,7 +106,7 @@
 |某日之前（不含当天）|`before + 日期`|2|
 |暂时、眼下|`for now`|0|
 |开始生效|`take effect`|1|
-|作为临时措施|`as a temporary measure`|0|
+|作为临时措施|`as a temporary measure`|1|
 |与 A 就 B 达成协议|`reach an agreement with A on B`|0|
 |对……的需求|`a requirement for A`|0|
 |一次一个|`one at a time`|1|
@@ -159,6 +162,9 @@
 |为某人省下最多的钱|`save someone the most money`|0|
 |即将过期|`be about to expire`|0|
 |在星期几有空|`be available on + 星期`|0|
+|另一名员工|`another staff member`|0|
+|说明……的原因|`explain the reason for A`|0|
+|能代表……|`be representative of A`|0|
 
 ### 3. 软件项目管理
 
@@ -197,7 +203,7 @@
 |验收范围|`acceptance scope`|3|
 |下一个审批阶段|`the next approval stage`|0|
 |遗留需求|`remaining requirements`|0|
-|开发工作量|`development effort`|0|
+|开发工作量|`development effort`|1|
 |迁移计划|`migration plan`|0|
 |旧接口停用|`shutdown of the old API`|2|
 |完成开发和测试|`complete development and testing`|2|
@@ -239,7 +245,7 @@
 |配送时效|`delivery times`|0|
 |运输成本|`transportation costs`|0|
 |替代商品|`substitute products`|0|
-|补货算法|`replenishment algorithm`|0|
+|补货算法|`replenishment algorithm`|1|
 |补货建议|`replenishment recommendations`|1|
 |商品批次追溯能力|`product batch traceability`|0|
 |商品批次编号|`product batch numbers`|3|
@@ -321,6 +327,21 @@
 |配送员|`delivery drivers`|0|
 |到货（货物）|`incoming goods`|0|
 |订单创建时间|`order creation time`|0|
+|清点商品|`count the items`|0|
+|进行库存盘点|`conduct a stocktake`|0|
+|实际盘点数量|`the quantity actually counted`|0|
+|重新清点商品|`recount the items`|0|
+|在旺季|`during the peak season`|0|
+|在淡季|`during the off-season`|0|
+|库存不足|`have insufficient inventory`|0|
+|积压过多库存|`accumulate excess inventory`|0|
+|接单|`accept an order`|0|
+|完成备货|`finish preparing an order`|0|
+|取货通知|`pickup notification`|0|
+|可取货|`ready for pickup`|0|
+|商品失窃率|`merchandise theft rate`|0|
+|社区门店|`neighborhood stores`|0|
+|经营环境|`operating environments`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -377,6 +398,11 @@
 |计算错误|`calculation errors`|0|
 |交易数据已丢失|`transaction data has been lost`|0|
 |差异仍然存在|`discrepancies still exist`|0|
+|反映季节性变化|`reflect seasonal changes`|0|
+|销量|`sales volume`|0|
+|季节性因素|`seasonal factors`|0|
+|批准额外费用|`approve additional fees`|0|
+|设备维护成本|`equipment maintenance costs`|0|
 
 ### 6. 会员、权限与异常处理
 
