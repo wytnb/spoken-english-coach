@@ -26,11 +26,10 @@
 |对于……的情况|`for cases where ...`|1|
 |做某事之前|`before doing something`|0|
 |继续做某事|`continue doing something`|0|
-|……的数量|`the number of + 复数名词`|1|
+|……的数量|`the number of + 复数名词`|2|
 |若干个……|`a number of + 复数名词`|0|
 |可能由……造成（被动语态）|`may be caused by ...`|5|
 |在做某事的同时|`while doing something`|1|
-|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|6|
 |做完某事之后|`after doing something`|0|
 |导致某人或某物做某事|`cause A to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
@@ -56,6 +55,8 @@
 |等待某人做某事|`wait for someone to do something`|0|
 |有助于做某事|`help do something`|0|
 |提醒某人哪些……|`remind someone which ...`|0|
+|不再能够做某事|`be no longer able to do something`|0|
+|在……的情况下|`in situations where ...`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -65,7 +66,7 @@
 |减少工作量|`reduce the workload`|2|
 |完成培训|`complete training`|1|
 |明确何时……|`specify when ...`|1|
-|为……设上限|`set a limit on A`|0|
+|为……设上限|`set a limit on A`|1|
 |满足条件|`meet the conditions / the conditions are met`|1|
 |就某事达成一致（不带协商对象）|`agree on A`|1|
 |持续跟踪……|`keep track of A`|0|
@@ -172,13 +173,19 @@
 |生效日期|`effective date`|0|
 |将 A 融入 B|`incorporate A into B`|0|
 |初步调查|`initial investigation`|0|
+|对某种商品的需求|`demand for A`|0|
+|提交某物进行审批|`submit something for approval`|0|
+|在理想条件下|`under ideal conditions`|0|
+|将数据录入某系统|`enter data into a system`|0|
+|连续若干天|`for + 数字 + consecutive days`|0|
+|同时|`at the same time`|0|
 
 ### 3. 软件项目管理
 
 |中文含义|正确英文表达|熟练度|
 |---|---|---:|
 |例外条件|`exception criteria`|0|
-|正式签字确认（动词）|`formally sign off`|1|
+|正式签字确认（动词）|`formally sign off`|2|
 |关键路径|`critical path`|1|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
@@ -242,6 +249,7 @@
 |修复问题|`fix issues`|0|
 |超时的请求|`timed-out requests`|0|
 |关闭某项功能|`turn off a feature`|0|
+|正常运行|`run normally`|0|
 
 ### 4. 零售与供应链
 
@@ -271,7 +279,7 @@
 |预约已满|`fully booked`|5|
 |其他可选时间段|`alternative time slots`|1|
 |迟到的货车|`late-arriving trucks`|2|
-|临时取消预约|`last-minute cancellations`|3|
+|临时取消预约|`last-minute cancellations`|4|
 |卸货口利用率|`unloading dock utilization`|0|
 |司机平均等待时间|`average driver wait time`|3|
 |批次数据完整率|`batch data completeness rate`|0|
@@ -327,13 +335,13 @@
 |在召回期间定位商品|`locate products during a recall`|0|
 |生成库存清单|`generate an inventory list`|2|
 |创建运单|`create a waybill`|1|
-|重新提交订单|`resubmit an order`|1|
+|重新提交订单|`resubmit an order`|2|
 |退还商品|`return an item`|0|
 |扫描小票上的条形码|`scan the barcode on the receipt`|0|
 |尚未发货|`remain unshipped`|0|
 |部分发货|`partially shipped`|0|
 |分别追踪每个包裹|`track each package separately`|0|
-|市场需求|`market demand`|0|
+|市场需求|`market demand`|1|
 |在指定时段内送达|`arrive within the specified time slot`|0|
 |配送员|`delivery drivers`|0|
 |到货（货物）|`incoming goods`|0|
@@ -357,6 +365,11 @@
 |申请退货|`request a return`|0|
 |实时通道拥堵情况|`real-time aisle congestion`|0|
 |拣货路线|`picking route`|0|
+|售罄|`sell out`|0|
+|缺货|`be out of stock`|0|
+|照明条件|`lighting conditions`|0|
+|扫码成功率|`scanning success rate`|0|
+|有效预约|`active appointments`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -364,7 +377,7 @@
 |---|---|---:|
 |合同价格|`contract prices`|0|
 |按相同规则重新计算|`recalculate using the same rules`|0|
-|采购订单|`purchase orders`|3|
+|采购订单|`purchase orders`|4|
 |收货记录|`goods receipts`|0|
 |供应商发票|`supplier invoices`|1|
 |完全匹配|`match exactly`|0|
@@ -380,7 +393,7 @@
 |统计口径|`calculation methodology`|0|
 |统计周期|`reporting period`|3|
 |根本原因|`root cause`|6|
-|数据差异|`data discrepancy`|0|
+|数据差异|`data discrepancy`|1|
 |数据一致性|`data consistency`|0|
 |转换规则|`transformation rules`|0|
 |误判率|`false-positive rate`|0|
@@ -419,6 +432,8 @@
 |批准额外费用|`approve additional fees`|0|
 |设备维护成本|`equipment maintenance costs`|0|
 |付款处理|`payment processing`|0|
+|采购总数量|`total purchase quantity`|0|
+|数量翻倍|`the quantity doubles`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -470,7 +485,6 @@
 |中文含义|正确英文表达|熟练度|
 |---|---|---:|
 |暂时无法解决|`This can't be resolved right away.`|0|
-|尚不能得出这个结论|`We can't draw that conclusion yet`|6|
 |真正重要的是……|`What really matters is ...`|0|
 |对于是否……仍有争议|`There is still disagreement over whether ...`|0|
 |明确负责人和截止时间|`clarify who's responsible and when the work is due`|0|
@@ -495,6 +509,7 @@
 |不建议做某事|`I don't recommend doing something`|
 |……不一定意味着……|`... doesn't necessarily mean that ...`|
 |防止某事发生|`prevent something from happening`|
+|只有……才……（Only if 句首倒装）|`Only if + 从句 + 助动词/情态动词/be + 主语 + ...`|
 
 ### 2. 动词结构与固定搭配
 
@@ -528,4 +543,6 @@
 
 ### 7. 通用职场沟通句型
 
-*暂无条目。*
+|中文含义|正确英文表达|
+|---|---|
+|尚不能得出这个结论|`We can't draw that conclusion yet`|
