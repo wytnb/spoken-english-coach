@@ -8,13 +8,13 @@
 |---|---|---:|
 |建议做某事|`suggest doing something`|0|
 |用 suggest 建议某人做某事（从句原形）|`suggest that A do something`|0|
-|考虑做某事|`consider doing something`|0|
+|考虑做某事|`consider doing something`|1|
 |优先做某事|`prioritize doing something`|1|
 |让某人或系统执行操作|`have A do something`|2|
 |让某人做某事|`let someone do something`|0|
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
-|安排某人执行某操作|`arrange for someone to do something`|3|
+|安排某人执行某操作|`arrange for someone to do something`|2|
 |防止某人或某物被……|`prevent A from being + 过去分词`|2|
 |代替做某事|`instead of doing something`|2|
 |在……之前（接完整从句）|`before + 从句`|1|
@@ -24,7 +24,7 @@
 |需要被……|`need to be + 过去分词`|0|
 |尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
 |对于……的情况|`for cases where ...`|1|
-|做某事之前|`before doing something`|0|
+|做某事之前|`before doing something`|1|
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|2|
 |若干个……|`a number of + 复数名词`|0|
@@ -57,6 +57,10 @@
 |提醒某人哪些……|`remind someone which ...`|0|
 |不再能够做某事|`be no longer able to do something`|0|
 |在……的情况下|`in situations where ...`|0|
+|提醒某人有多少……|`remind someone how many ...`|0|
+|强制某人做某事|`make it mandatory for someone to do something`|0|
+|不愿意做某事|`be unwilling to do something`|0|
+|可能没有做过某事|`may not have + 过去分词`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -85,7 +89,7 @@
 |将 A 纳入 B|`include A in B`|1|
 |向 B 推出 A（名词宾语）|`roll out A to B`|0|
 |向 B 推出它（代词居中）|`roll it out to B`|0|
-|比较 A 和 B|`compare A with B`|2|
+|比较 A 和 B|`compare A with B`|3|
 |属于……范围|`fall within ... scope`|4|
 |逐项确认是否……|`confirm, for each A, whether ...`|1|
 |集中在……|`be concentrated in A`|1|
@@ -130,7 +134,7 @@
 |在本周结束前|`by the end of this week`|1|
 |在截止日期前完成|`complete A by the deadline`|0|
 |已生效（状态）|`be in effect`|0|
-|将……重置为零|`reset A to zero`|1|
+|将……重置为零|`reset A to zero`|0|
 |有限数量的……|`a limited number of + 复数名词`|0|
 |转交人工处理|`pass A on for manual handling`|0|
 |补齐缺失的数据|`fill in missing data`|1|
@@ -178,7 +182,13 @@
 |在理想条件下|`under ideal conditions`|0|
 |将数据录入某系统|`enter data into a system`|0|
 |连续若干天|`for + 数字 + consecutive days`|0|
-|同时|`at the same time`|0|
+|同时|`at the same time`|1|
+|引导某人前往某处|`direct someone to a place`|0|
+|将某项指标降低一定百分比|`reduce A by a certain percentage`|0|
+|有效期|`validity period`|0|
+|在某个月份|`in + 月份`|0|
+|掩盖问题|`mask a problem`|0|
+|消除……的影响|`eliminate the impact of A`|0|
 
 ### 3. 软件项目管理
 
@@ -186,7 +196,7 @@
 |---|---|---:|
 |例外条件|`exception criteria`|0|
 |正式签字确认（动词）|`formally sign off`|2|
-|关键路径|`critical path`|1|
+|关键路径|`critical path`|2|
 |发布计划|`release schedule`|1|
 |上线计划|`go-live plan`|1|
 |系统上线|`go live`|1|
@@ -245,11 +255,12 @@
 |将 A 下载到本地|`download A locally`|0|
 |网络连接恢复|`the internet connection is restored`|0|
 |自动上传|`automatically upload`|0|
-|项目（区别于项目集）|`project`|0|
+|项目（区别于项目集）|`project`|1|
 |修复问题|`fix issues`|0|
 |超时的请求|`timed-out requests`|0|
 |关闭某项功能|`turn off a feature`|0|
 |正常运行|`run normally`|0|
+|完成对……的测试|`complete testing of A`|0|
 
 ### 4. 零售与供应链
 
@@ -364,12 +375,15 @@
 |下单|`place an order`|0|
 |申请退货|`request a return`|0|
 |实时通道拥堵情况|`real-time aisle congestion`|0|
-|拣货路线|`picking route`|0|
+|拣货路线|`picking route`|1|
 |售罄|`sell out`|0|
 |缺货|`be out of stock`|0|
 |照明条件|`lighting conditions`|0|
 |扫码成功率|`scanning success rate`|0|
 |有效预约|`active appointments`|0|
+|收银员|`cashier`|0|
+|收银台|`checkout counter`|0|
+|车辆装载率|`vehicle load factor`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -392,7 +406,6 @@
 |指标定义|`metric definitions`|0|
 |统计口径|`calculation methodology`|0|
 |统计周期|`reporting period`|3|
-|根本原因|`root cause`|6|
 |数据差异|`data discrepancy`|1|
 |数据一致性|`data consistency`|0|
 |转换规则|`transformation rules`|0|
@@ -434,6 +447,8 @@
 |付款处理|`payment processing`|0|
 |采购总数量|`total purchase quantity`|0|
 |数量翻倍|`the quantity doubles`|0|
+|实际节省的金额|`actual savings`|0|
+|潜在的成本节省|`potential cost savings`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -479,6 +494,8 @@
 |最大的折扣|`the largest discount`|0|
 |优惠券核销率|`coupon redemption rate`|0|
 |给某人折扣|`give someone a discount`|0|
+|会员积分余额|`loyalty point balance`|0|
+|积分到期|`points expire`|0|
 
 ### 7. 通用职场沟通句型
 
@@ -533,7 +550,9 @@
 
 ### 5. 采购、财务与数据分析
 
-*暂无条目。*
+|中文含义|正确英文表达|
+|---|---|
+|根本原因|`root cause`|
 
 ### 6. 会员、权限与异常处理
 
