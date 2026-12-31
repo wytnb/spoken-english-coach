@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/wytnb/spoken-english-coach/main/00-main-prompt
 |---|---|---|
 |[新场景](01-new-scene.md)|先定业务任务，主动复习两个独立知识点，出题后等英文作答|无|
 |[回答和重答](02-correction.md)|逐句检查，通过后提示结算，等我发出口令|无|
-|[结算](03-settlement.md)|按本场实际用法判分，更新最近 5 场和待迁移结算|仅[训练日志](training-log.md)|
+|[结算](03-settlement.md)|按本场实际用法判分，保留最近 10 场并更新本批待迁移结算|仅[训练日志](training-log.md)|
 |[迁移整理](04-consolidation.md)|收到明确指令后合并本批记录，更新归属并清空已合并结算|日志及有变化的[表达清单](phrasebook.md)和[清单版本](rules-version.txt)|
 
 未结算场景只保存在当前对话。结算满 5 场时提示迁移，不自动执行。迁移后可以新开对话从 1/5 继续。
