@@ -8,13 +8,13 @@
 |---|---|---:|
 |建议做某事|`suggest doing something`|0|
 |用 suggest 建议某人做某事（从句原形）|`suggest that A do something`|0|
-|考虑做某事|`consider doing something`|1|
+|考虑做某事|`consider doing something`|0|
 |优先做某事|`prioritize doing something`|1|
 |让某人或系统执行操作|`have A do something`|2|
 |让某人做某事|`let someone do something`|0|
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
-|安排某人执行某操作|`arrange for someone to do something`|2|
+|安排某人执行某操作|`arrange for someone to do something`|3|
 |防止某人或某物被……|`prevent A from being + 过去分词`|2|
 |代替做某事|`instead of doing something`|2|
 |在……之前（接完整从句）|`before + 从句`|1|
@@ -24,7 +24,7 @@
 |需要被……|`need to be + 过去分词`|0|
 |尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
 |对于……的情况|`for cases where ...`|1|
-|做某事之前|`before doing something`|1|
+|做某事之前|`before doing something`|2|
 |继续做某事|`continue doing something`|0|
 |……的数量|`the number of + 复数名词`|2|
 |若干个……|`a number of + 复数名词`|0|
@@ -34,7 +34,7 @@
 |导致某人或某物做某事|`cause A to do something`|0|
 |未能完成某项操作|`fail to do something`|0|
 |为避免做某事|`to avoid doing something`|0|
-|即使……也……|`even if ...`|1|
+|即使……也……|`even if ...`|2|
 |协助某人做某事|`assist someone in doing something`|0|
 |使某人难以做某事|`make it difficult for someone to do something`|2|
 |向某人承诺某事|`promise someone something`|0|
@@ -49,7 +49,7 @@
 |将暂时无法做某事|`will temporarily be unable to do something`|0|
 |超过一半的……|`over half of the ...`|0|
 |A 时期的某指标是 B 时期的 n 倍（that 指代指标）|`... in A is n times that in B`|0|
-|直到……才……|`not ... until ...`|0|
+|直到……才……|`not ... until ...`|1|
 |虽然……但……（主句不用 but）|`Although A, B.`|0|
 |花费时间做某事|`spend time doing something`|0|
 |等待某人做某事|`wait for someone to do something`|0|
@@ -61,6 +61,8 @@
 |强制某人做某事|`make it mandatory for someone to do something`|0|
 |不愿意做某事|`be unwilling to do something`|0|
 |可能没有做过某事|`may not have + 过去分词`|0|
+|比较时用 that 指代前文的单数名词|`... is higher than that ...`|0|
+|通过做某事|`by doing something`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -76,7 +78,7 @@
 |持续跟踪……|`keep track of A`|0|
 |对……产生影响|`have an impact on A`|0|
 |评估 A 对 B 的影响|`assess the impact of A on B`|3|
-|将 A 与 B 关联|`link A to B`|1|
+|将 A 与 B 关联|`link A to B`|2|
 |在系统中查看状态|`check the status in the system`|0|
 |将 A 发送给 B|`send A to B`|2|
 |给某人提供某物|`provide someone with A`|0|
@@ -86,13 +88,13 @@
 |重新开放空出的时间段|`reopen the vacated time slots`|2|
 |评估……的效果|`evaluate the effectiveness of A`|4|
 |记录失败原因|`record the reason for the failure`|0|
-|将 A 纳入 B|`include A in B`|1|
+|将 A 纳入 B|`include A in B`|0|
 |向 B 推出 A（名词宾语）|`roll out A to B`|0|
 |向 B 推出它（代词居中）|`roll it out to B`|0|
 |比较 A 和 B|`compare A with B`|3|
-|属于……范围|`fall within ... scope`|4|
+|属于……范围|`fall within ... scope`|5|
 |逐项确认是否……|`confirm, for each A, whether ...`|1|
-|集中在……|`be concentrated in A`|1|
+|集中在……|`be concentrated in A`|2|
 |按统一规则计算|`use the same calculation rules`|0|
 |将 A 推迟一段时间|`postpone A by + 时长`|2|
 |并行运行|`run in parallel`|3|
@@ -114,7 +116,7 @@
 |对……的请求|`a request for A`|0|
 |某日之前（不含当天）|`before + 日期`|3|
 |暂时、眼下|`for now`|0|
-|开始生效|`take effect`|0|
+|开始生效|`take effect`|1|
 |作为临时措施|`as a temporary measure`|1|
 |与 A 就 B 达成协议|`reach an agreement with A on B`|0|
 |对……的需求|`a requirement for A`|0|
@@ -189,6 +191,11 @@
 |在某个月份|`in + 月份`|0|
 |掩盖问题|`mask a problem`|0|
 |消除……的影响|`eliminate the impact of A`|0|
+|解释需要解决的问题|`explain an issue`|0|
+|在岗、当班|`be on duty`|0|
+|与某人同组|`be in the same group as someone`|0|
+|无法确定是否……|`can't be sure whether ...`|0|
+|明确提到某事|`explicitly mention something`|0|
 
 ### 3. 软件项目管理
 
@@ -261,6 +268,9 @@
 |关闭某项功能|`turn off a feature`|0|
 |正常运行|`run normally`|0|
 |完成对……的测试|`complete testing of A`|0|
+|需求文档|`requirements document`|0|
+|验收依据|`basis for acceptance`|0|
+|某事的合同依据|`contractual basis for A`|0|
 
 ### 4. 零售与供应链
 
@@ -269,7 +279,7 @@
 |预约|`book an appointment`|0|
 |库存可用性|`inventory availability`|0|
 |库存周转率|`inventory turnover rate`|1|
-|缺货率|`stockout rate`|3|
+|缺货率|`stockout rate`|4|
 |订单履约|`order fulfillment`|3|
 |订单量|`order volume`|0|
 |配送时效|`delivery times`|0|
@@ -384,6 +394,11 @@
 |收银员|`cashier`|0|
 |收银台|`checkout counter`|0|
 |车辆装载率|`vehicle load factor`|0|
+|结账时|`at checkout`|0|
+|履行订单|`fulfill an order`|0|
+|商品预订选项|`pre-order option`|0|
+|预计取货日期|`estimated pickup date`|0|
+|新增库存|`additional inventory`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -449,6 +464,8 @@
 |数量翻倍|`the quantity doubles`|0|
 |实际节省的金额|`actual savings`|0|
 |潜在的成本节省|`potential cost savings`|0|
+|销售额|`sales revenue`|0|
+|进一步分析发现……|`Further analysis shows that ...`|0|
 
 ### 6. 会员、权限与异常处理
 

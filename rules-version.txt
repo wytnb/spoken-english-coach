@@ -1,2 +1,2 @@
 rules=2026-12-31.1
-phrasebook=2026-12-30.2
+phrasebook=2026-12-31.1
