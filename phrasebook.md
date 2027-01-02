@@ -15,12 +15,12 @@
 |使某人或系统能够做某事|`enable A to do something`|0|
 |要求某人执行某操作|`require someone to do something`|1|
 |安排某人执行某操作|`arrange for someone to do something`|3|
-|防止某人或某物被……|`prevent A from being + 过去分词`|2|
+|防止某人或某物被……|`prevent A from being + 过去分词`|3|
 |代替做某事|`instead of doing something`|2|
 |在……之前（接完整从句）|`before + 从句`|1|
 |在……之后（接完整从句）|`after + 从句`|2|
 |已经被……（现在完成时被动）|`have/has already been + 过去分词`|0|
-|用 recommend 建议某人做某事（从句原形）|`recommend that A do something`|0|
+|用 recommend 建议某人做某事（从句原形）|`recommend that A do something`|1|
 |需要被……|`need to be + 过去分词`|0|
 |尚未被……的（定语从句）|`... that hasn't/haven't been + 过去分词 + yet`|0|
 |对于……的情况|`for cases where ...`|1|
@@ -41,7 +41,7 @@
 |……的订单（关系从句）|`orders where ...`|0|
 |必须受限制的……|`... that must be restricted`|1|
 |做某事时（同时发生）|`when doing something`|0|
-|需要某人做某事|`need someone to do something`|0|
+|需要某人做某事|`need someone to do something`|1|
 |可能已经被……|`may already have been + 过去分词`|0|
 |已经确认……的对象|`... for which we've confirmed that ...`|0|
 |只要……|`as long as ...`|1|
@@ -63,6 +63,8 @@
 |可能没有做过某事|`may not have + 过去分词`|0|
 |比较时用 that 指代前文的单数名词|`... is higher than that ...`|0|
 |通过做某事|`by doing something`|0|
+|希望做某事|`hope to do something`|0|
+|比率不低于某个百分比|`a rate of at least X%`|0|
 
 ### 2. 动词结构与固定搭配
 
@@ -109,10 +111,10 @@
 |将 A 限制在 B 范围内|`restrict A to B`|0|
 |对……负责|`be responsible for A`|1|
 |在小范围内|`on a small scale`|0|
-|仅凭……|`based on A alone`|0|
+|仅凭……|`based on A alone`|1|
 |……的增加|`an increase in A`|0|
 |……的下降|`a decline in A`|0|
-|从 A 中区分出 B|`distinguish B from A`|1|
+|从 A 中区分出 B|`distinguish B from A`|2|
 |对……的请求|`a request for A`|0|
 |某日之前（不含当天）|`before + 日期`|3|
 |暂时、眼下|`for now`|0|
@@ -163,7 +165,7 @@
 |某项规定适用于……|`a policy applies to A`|0|
 |某项指标的下降|`a drop in A`|0|
 |……的变化|`changes in A`|0|
-|将 A 标记为 B|`mark A as B`|0|
+|将 A 标记为 B|`mark A as B`|1|
 |恢复正常作业|`resume normal operations`|0|
 |在两个时间点之间|`between A and B`|0|
 |向某人推荐某物|`recommend something to someone`|0|
@@ -173,7 +175,7 @@
 |为某人省下最多的钱|`save someone the most money`|0|
 |即将过期|`be about to expire`|1|
 |在星期几有空|`be available on + 星期`|0|
-|另一名员工|`another staff member`|0|
+|另一名员工|`another staff member`|1|
 |说明……的原因|`explain the reason for A`|0|
 |能代表……|`be representative of A`|0|
 |生效日期|`effective date`|0|
@@ -196,6 +198,13 @@
 |与某人同组|`be in the same group as someone`|0|
 |无法确定是否……|`can't be sure whether ...`|0|
 |明确提到某事|`explicitly mention something`|0|
+|与团队就某事达成一致|`align with the team on something`|6|
+|旨在做某事|`be intended to do something`|0|
+|逐个、逐项（针对每一个）|`for each A`|0|
+|向某人确认哪一个……|`confirm with someone which ...`|0|
+|在同一天|`on the same day`|0|
+|差异很大|`vary significantly`|0|
+|正确处理某事|`handle something correctly`|0|
 
 ### 3. 软件项目管理
 
@@ -249,7 +258,7 @@
 |将 A 设为验收条件|`make A an acceptance criterion`|0|
 |开展试点|`run a pilot`|0|
 |批量导出报表|`export reports in bulk`|0|
-|进行现场测试|`run on-site testing`|0|
+|进行现场测试|`run on-site testing`|1|
 |设备清单|`equipment list`|0|
 |安装说明|`installation guide`|0|
 |技术团队|`technical team`|0|
@@ -271,6 +280,7 @@
 |需求文档|`requirements document`|0|
 |验收依据|`basis for acceptance`|0|
 |某事的合同依据|`contractual basis for A`|0|
+|覆盖原有规则|`overwrite an existing rule`|0|
 
 ### 4. 零售与供应链
 
@@ -370,7 +380,7 @@
 |清点商品|`count the items`|0|
 |进行库存盘点|`conduct a stocktake`|0|
 |实际盘点数量|`the quantity actually counted`|0|
-|重新清点商品|`recount the items`|0|
+|重新清点商品|`recount the items`|1|
 |在旺季|`during the peak season`|0|
 |在淡季|`during the off-season`|0|
 |库存不足|`have insufficient inventory`|0|
@@ -388,8 +398,8 @@
 |拣货路线|`picking route`|1|
 |售罄|`sell out`|0|
 |缺货|`be out of stock`|0|
-|照明条件|`lighting conditions`|0|
-|扫码成功率|`scanning success rate`|0|
+|照明条件|`lighting conditions`|1|
+|扫码成功率|`scanning success rate`|1|
 |有效预约|`active appointments`|0|
 |收银员|`cashier`|0|
 |收银台|`checkout counter`|0|
@@ -399,6 +409,8 @@
 |商品预订选项|`pre-order option`|0|
 |预计取货日期|`estimated pickup date`|0|
 |新增库存|`additional inventory`|0|
+|褪色的条形码|`faded barcodes`|0|
+|在三家不同类型的门店|`at three stores of different types`|0|
 
 ### 5. 采购、财务与数据分析
 
@@ -406,7 +418,7 @@
 |---|---|---:|
 |合同价格|`contract prices`|0|
 |按相同规则重新计算|`recalculate using the same rules`|0|
-|采购订单|`purchase orders`|4|
+|采购订单|`purchase orders`|5|
 |收货记录|`goods receipts`|0|
 |供应商发票|`supplier invoices`|1|
 |完全匹配|`match exactly`|0|
@@ -426,7 +438,7 @@
 |转换规则|`transformation rules`|0|
 |误判率|`false-positive rate`|0|
 |人工审核量|`manual review volume`|0|
-|阈值|`threshold`|2|
+|阈值|`threshold`|3|
 |实际采用率|`actual adoption rate`|1|
 |自动价格校验|`automatic price validation`|0|
 |价格差异|`price discrepancies`|0|
@@ -466,6 +478,10 @@
 |潜在的成本节省|`potential cost savings`|0|
 |销售额|`sales revenue`|0|
 |进一步分析发现……|`Further analysis shows that ...`|0|
+|采购订单上的数量|`quantities on a purchase order`|0|
+|下单日期|`order date`|0|
+|故意拆分订单的行为|`deliberate order splitting`|0|
+|采购申请人|`requester`|0|
 
 ### 6. 会员、权限与异常处理
 
@@ -549,7 +565,6 @@
 
 |中文含义|正确英文表达|
 |---|---|
-|与团队就某事达成一致|`align with the team on something`|
 
 ### 3. 软件项目管理
 
